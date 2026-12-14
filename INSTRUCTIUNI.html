@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instrucțiuni schelet — site-uri de grile</title>
+<style>
+  body{font-family:Inter,system-ui,sans-serif;background:#0f1117;color:#e2e8f0;margin:0}
+  main{max-width:900px;margin:0 auto;padding:24px 16px 64px}
+  h1{color:#f59e0b} h2{color:#4f8ef7;margin-top:36px} code,pre{background:#1a1d27;border:1px solid #2e3242;border-radius:8px}
+  code{padding:2px 6px} pre{padding:12px;overflow:auto}
+  .warn{background:#2a2118;border:1px solid #f59e0b;border-radius:10px;padding:12px 14px}
+  table{border-collapse:collapse;width:100%} td,th{border:1px solid #2e3242;padding:8px;text-align:left}
+</style>
+</head>
+<body>
+<main>
+<h1>Schelet master — instrucțiuni de lucru</h1>
+<p>Acesta e <strong>fișierul de contract</strong> al scheletului. Motorul e copia curată a
+<code>SGBD-prep-and-site-an2-sem2@main</code> (cea mai avansată generație verificată,
+2026-12-14), îmbunătățită cu extragerea și schema din <code>structuri-de-date@translated-sets</code>.
+Nu modifica motorul (<code>index.html</code>) decât prin <code>data/config.json</code>.</p>
+
+<h2>1. Structura site-ului</h2>
+<table>
+<tr><th>Fișier / folder</th><th>Rol</th></tr>
+<tr><td><code>index.html</code></td><td>Motorul quiz (React+Babel CDN, fără build). NU-l edita manual.</td></tr>
+<tr><td><code>answers.html</code></td><td>Căutare răspuns corect în seturi.</td></tr>
+<tr><td><code>materials.html</code></td><td>Pagina de materiale (PDF-uri).</td></tr>
+<tr><td><code>data/config.json</code></td><td>Registrul seturilor + titluri + presetări. AICI înregistrezi seturi noi.</td></tr>
+<tr><td><code>data/website.json</code></td><td>Metadate/pagina de start (obligatoriu, altfel eroare la încărcare).</td></tr>
+<tr><td><code>sets/*.json</code>, <code>sets_en/*.json</code></td><td>Băncile de întrebări RO + oglinda EN.</td></tr>
+<tr><td><code>assets/&lt;set&gt;/</code></td><td>Imaginile întrebărilor/răspunsurilor.</td></tr>
+<tr><td><code>scripts/*.js</code></td><td>Extractori Node moșteniți din structuri (sunt exemple adaptabile).</td></tr>
+<tr><td><code>in-import/</code></td><td>Sursele brute (PDF/DOCX/TXT/HTML/poze) — nu se publică.</td></tr>
+<tr><td><code>.github/workflows/pages.yml</code></td><td>Deploy GitHub Pages la push pe main.</td></tr>
+</table>
+
+<h2>2. Primul lucru după clonare (obligatoriu)</h2>
+<ol>
+<li>Schimbă <code>title</code>/<code>subtitle</code> în <code>data/config.json</code> și <code>title</code>/<code>description</code> în <code>data/website.json</code>.</li>
+<li>Schimbă <code>&lt;title&gt;</code> din <code>index.html</code>, <code>answers.html</code>, <code>materials.html</code>.</li>
+<li>Șterge setul <code>exemplu</code> din <code>displayOrder</code>/<code>sets</code> când ai primul set real (sau păstrează-l ca demo).</li>
+</ol>
+
+<h2>3. Formatul unui set (schema)</h2>
+<p>Vezi <code>SCHEMA.md</code> + <code>SCHEMA.json</code>. Minimul: <code>id</code>, <code>question</code>,
+<code>answers[]</code> cu <code>text</code> + <code>isCorrect</code>. Imaginile: <code>images:[{src,alt}]</code>
+pe întrebare sau pe răspuns. Multi-corect: mai multe <code>isCorrect:true</code>.</p>
+<div class="warn">Fiecare set RO trebuie să aibă oglindă EN în <code>sets_en/</code> cu ACELAȘI număr de întrebări și aceiași <code>id</code>-uri — altfel modul EN arată gol/greșit.</div>
+
+<h2>4. Extragere din surse — pipeline unic + OCR local</h2>
+<p>Comanda universală (detectează tipul după extensie și validează la final):</p>
+<pre>python -I -X utf8 ..\_tools\extract\pipeline.py &lt;sursa&gt; sets\&lt;nume&gt;.json --assets-dir assets --set &lt;nume&gt;</pre>
+<ul>
+<li><strong>DOCX</strong> (<code>extrage_docx.py</code>) — marcaje reale: highlight verde pe run, linia „Răspunsul corect este:”, chei „Raspuns A/B sau E”, tabele ISF cu <code>*</code>. Culoarea de temă <code>31708F</code> NU e marcaj (doar opțiune explicită <code>--color-correct</code>).</li>
+<li><strong>PDF</strong> (<code>extrage_pdf.py</code>) — text nativ; dacă e scanat (text sărac) → OCR automat pe pagini randate.</li>
+<li><strong>XLSX/CSV</strong> (<code>extrage_xlsx.py</code>) — blocuri ISF cu <code>*</code>, tabele plate, sau text liber.</li>
+<li><strong>TXT/MD</strong> — parsere din <code>_common.py</code>: Moodle (<code>**N** întrebare</code>), <code>{.mark}</code>/(corect), <code>Question N / Correct:</code>, numerotat+marcat, study-notes (fără corecte, raportate).</li>
+<li><strong>Imagini/capturi</strong> (<code>extrage_imagini.py</code> + <code>..\_tools\ocr\ocr_engine.py</code>) — RapidOCR → EasyOCR fallback (ambele verificate local 2026-12-14); imaginea se copiază în <code>assets/</code> și se leagă cu <code>images</code>. Fără cheie în captură → întrebări emise cu corectele goale și <code>source</code> marcat pentru completare manuală (validatorul le respinge la publicare, corect).</li>
+<li><strong>HTML</strong> — <code>extrage_html_pool.py</code> (<code>const POOL</code>). <strong>Node (structuri)</strong> — <code>scripts/*.js</code>.</li>
+</ul>
+<div class="warn">Limite dovedite (nu inventa): WMF standalone nu se convertește în PNG prin LibreOffice headless (eroare „source file could not be loaded”) — calea corectă e DOCX→PDF→PNG; <code>PEAG quzzies.docx</code> are structură intercalată (o întrebare + o variantă) și dă randament parțial prin parserul generic — restul cere curățare manuală sau parser dedicat pe format.</div>
+
+<h2>5. Verificare înainte de orice publicare</h2>
+<pre>python -I -X utf8 ..\_tools\validare.py sets\nume.json sets_en\nume.json
+python -m http.server 8765   # din folderul site-ului, apoi deschide http://localhost:8765</pre>
+<p>Validatorul respinge: duplicate interne pe set, 0 corecte, &lt;2 răspunsuri, imagini lipsă, id-uri duplicate.</p>
+
+<h2>6. Adăugarea unui set nou (checklist)</h2>
+<ol>
+<li>Pune sursa în <code>in-import/</code>.</li>
+<li>Extrage → <code>sets/&lt;id&gt;.json</code> (+ oglinda EN în <code>sets_en/</code>).</li>
+<li>Copiază pozele în <code>assets/&lt;id&gt;/</code>, leagă cu <code>images</code>.</li>
+<li>Înregistrează în <code>data/config.json</code>: intrare în <code>sets</code> + id în <code>displayOrder</code> + <code>presets</code>/<code>defaultCount</code>.</li>
+<li>Validează (§5) + test local.</li>
+</ol>
+
+<h2>7. Site nou de la zero</h2>
+<pre>.\_tools\creeaza-site.ps1 -Slug "materie-noua" -Titlu "Materie Nouă" -Subtitlu "Descriere scurtă"</pre>
+<p>Publicarea pe GitHub Pages se face numai cu „da” explicit (repo nou + push pe main → workflow-ul Pages).</p>
+
+<h2>8. Ce nu face motorul (goluri cunoscute, verificate)</h2>
+<p>Fără cronometru, fără bookmark-uri, fără explicații per întrebare, fără print rezultate.
+Câmpurile <code>category/code/sourceType</code> sunt păstrate în JSON dar ignorate de UI azi.</p>
+</main>
+</body>
+</html>

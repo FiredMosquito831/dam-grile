@@ -1,0 +1,66 @@
+{
+  "title": "DAM — Grile Examen Android",
+  "subtitle": "Dezvoltare aplicații mobile (DMA01–DMA09)",
+  "displayOrder": [
+    "oficiale",
+    "complet",
+    "generate"
+  ],
+  "defaultSet": "oficiale",
+  "links": {
+    "youtube": "https://www.youtube.com/"
+  },
+  "sets": {
+    "oficiale": {
+      "id": "oficiale",
+      "displayName": "Întrebări oficiale (132)",
+      "shortName": "OFICIALE",
+      "icon": "ph-seal-check",
+      "colorClass": "blue",
+      "dataFile": "sets/oficiale.json",
+      "englishDataFile": "sets_en/oficiale.json",
+      "chapters": null,
+      "presets": [
+        20,
+        50,
+        100,
+        "all"
+      ],
+      "defaultCount": 50
+    },
+    "complet": {
+      "id": "complet",
+      "displayName": "Complet (oficiale + generate, 474)",
+      "shortName": "COMPLET",
+      "icon": "ph-stack",
+      "colorClass": "emerald",
+      "dataFile": "sets/complet.json",
+      "englishDataFile": "sets_en/complet.json",
+      "chapters": null,
+      "presets": [
+        30,
+        50,
+        100,
+        "all"
+      ],
+      "defaultCount": 50
+    },
+    "generate": {
+      "id": "generate",
+      "displayName": "Generate (344)",
+      "shortName": "GENERATE",
+      "icon": "ph-sparkle",
+      "colorClass": "amber",
+      "dataFile": "sets/generate.json",
+      "englishDataFile": "sets_en/generate.json",
+      "chapters": null,
+      "presets": [
+        30,
+        50,
+        100,
+        "all"
+      ],
+      "defaultCount": 50
+    }
+  }
+}

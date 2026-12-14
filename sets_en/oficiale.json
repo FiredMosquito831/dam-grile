@@ -1,0 +1,3921 @@
+[
+ {
+  "id": 1,
+  "question": "Which functions from the following list are OS's job?",
+  "answers": [
+   {
+    "text": "manages the user interface",
+    "isCorrect": true
+   },
+   {
+    "text": "checks the I/O gates",
+    "isCorrect": true
+   },
+   {
+    "text": "file management",
+    "isCorrect": true
+   },
+   {
+    "text": "controls what applications are doing",
+    "isCorrect": true
+   },
+   {
+    "text": "manages hardware and software resources",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_02 p8",
+  "explanation": "All five are OS functions. DMA_02 p8 explicitly lists all including 'Check the I/O gates'. manages UI, checks I/O, file management, controls apps, manages HW/SW resources — all correct.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 2,
+  "question": "A user can interact with an activity after calling the callback method:",
+  "answers": [
+   {
+    "text": "onPause()",
+    "isCorrect": false
+   },
+   {
+    "text": "onCreate()",
+    "isCorrect": false
+   },
+   {
+    "text": "onDestroy()",
+    "isCorrect": false
+   },
+   {
+    "text": "onResume()",
+    "isCorrect": true
+   },
+   {
+    "text": "onStart()",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_03 p13",
+  "explanation": "From DMA_03 p13: 'Foreground lifetime – between onResume() and onPause()'. Only after onResume() can the user interact with the Activity.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 3,
+  "question": "Which of the following methods could be called when an activity goes in the background?",
+  "answers": [
+   {
+    "text": "onStop()",
+    "isCorrect": true
+   },
+   {
+    "text": "onPause()",
+    "isCorrect": true
+   },
+   {
+    "text": "onFinish()",
+    "isCorrect": false
+   },
+   {
+    "text": "onDestroy()",
+    "isCorrect": false
+   },
+   {
+    "text": "onStart()",
+    "isCorrect": false
+   },
+   {
+    "text": "onResume()",
+    "isCorrect": false
+   },
+   {
+    "text": "onCreate()",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_03 p13",
+  "explanation": "When going to background: onPause() (leaves foreground) → onStop() (fully hidden). onFinish() does not exist. onDestroy() is only when fully destroyed.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 4,
+  "question": "Two TextView controls cannot have the same parent at the same time if this is a container type:",
+  "answers": [
+   {
+    "text": "TableLayout",
+    "isCorrect": false
+   },
+   {
+    "text": "ScrollView",
+    "isCorrect": true
+   },
+   {
+    "text": "LinearLayout",
+    "isCorrect": false
+   },
+   {
+    "text": "AbsoluteLayout",
+    "isCorrect": false
+   },
+   {
+    "text": "RelativeLayout",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_05 p9",
+  "explanation": "ScrollView can only have a single direct child. If you have 2 TextViews, they cannot both be direct children of a ScrollView.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 5,
+  "question": "One of the methods can be used to select records from an SQLite table from SQLiteDatabase class:",
+  "answers": [
+   {
+    "text": "execSql() or select()",
+    "isCorrect": false
+   },
+   {
+    "text": "execSql() or query()",
+    "isCorrect": false
+   },
+   {
+    "text": "rawQuery() or select()",
+    "isCorrect": false
+   },
+   {
+    "text": "rawSelect() or select()",
+    "isCorrect": false
+   },
+   {
+    "text": "rawQuery() or query()",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_10 p19",
+  "explanation": "SQLiteDatabase provides rawQuery() (returns Cursor) and query() (structured method). execSQL() doesn't return results. select() doesn't exist.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 6,
+  "question": "Local services are initialized using the method:",
+  "answers": [
+   {
+    "text": "MailShell()",
+    "isCorrect": false
+   },
+   {
+    "text": "bindService()",
+    "isCorrect": false
+   },
+   {
+    "text": "Start()",
+    "isCorrect": false
+   },
+   {
+    "text": "startService()",
+    "isCorrect": true
+   },
+   {
+    "text": "bind()",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_03 p4",
+  "explanation": "startService() starts a local Service in Android. bindService() is for bound services. Start(), MailShell(), bind() don't exist.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 7,
+  "question": "Which type of control can be used in conjunction with an adapter?",
+  "answers": [
+   {
+    "text": "ToggleButton",
+    "isCorrect": false
+   },
+   {
+    "text": "ListView",
+    "isCorrect": true
+   },
+   {
+    "text": "AutoCompleteTextView",
+    "isCorrect": true
+   },
+   {
+    "text": "Spinner",
+    "isCorrect": true
+   },
+   {
+    "text": "GridView",
+    "isCorrect": true
+   },
+   {
+    "text": "WebView",
+    "isCorrect": false
+   },
+   {
+    "text": "ImageButton",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_06 p4-5",
+  "explanation": "ListView, GridView, Spinner implement AdapterView. AutoCompleteTextView also uses an adapter. WebView shows HTML. ToggleButton and ImageButton are simple controls without adapters.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 8,
+  "question": "What is an Android daemon?",
+  "answers": [
+   {
+    "text": "a special program that launches all other Android services",
+    "isCorrect": false
+   },
+   {
+    "text": "a thread in an Android application used for background processing",
+    "isCorrect": false
+   },
+   {
+    "text": "a specialized Android software component that doesn't have a GUI",
+    "isCorrect": false
+   },
+   {
+    "text": "an Android process that runs in the background, like a service",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_03 p4",
+  "explanation": "An Android daemon is a process running in the background, similar to a Service. It runs continuously performing tasks without direct user interaction.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 9,
+  "question": "What class could a custom adapter use to extend from?",
+  "answers": [
+   {
+    "text": "GenericAdapter",
+    "isCorrect": false
+   },
+   {
+    "text": "CursorAdapter",
+    "isCorrect": true
+   },
+   {
+    "text": "ListViewAdapter",
+    "isCorrect": false
+   },
+   {
+    "text": "StringAdapter",
+    "isCorrect": false
+   },
+   {
+    "text": "BaseAdapter",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_06 p4",
+  "explanation": "From DMA_06 p4: 'Classes that extend BaseAdapter : ArrayAdapter, CursorAdapter , SimpleAdapter'. GenericAdapter, ListViewAdapter, StringAdapter don't exist in Android SDK.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 10,
+  "question": "Which method is NOT used for displaying the layout of an activity?",
+  "answers": [
+   {
+    "text": "setContentView()",
+    "isCorrect": false
+   },
+   {
+    "text": "displayLayout()",
+    "isCorrect": true
+   },
+   {
+    "text": "setView()",
+    "isCorrect": true
+   },
+   {
+    "text": "displayView()",
+    "isCorrect": true
+   },
+   {
+    "text": "setLayoutView()",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_03 p15",
+  "explanation": "setContentView() is the ONLY real method. displayLayout(), setView(), displayView(), setLayoutView() do not exist in Android SDK.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 11,
+  "question": "For initializing a visual control priorly defined in the xml layout of an activity, which method should you use:",
+  "answers": [
+   {
+    "text": "findViewByName()",
+    "isCorrect": false
+   },
+   {
+    "text": "getControlById()",
+    "isCorrect": false
+   },
+   {
+    "text": "findControlById()",
+    "isCorrect": false
+   },
+   {
+    "text": "findViewById()",
+    "isCorrect": true
+   },
+   {
+    "text": "findControlByName()",
+    "isCorrect": false
+   },
+   {
+    "text": "getViewById()",
+    "isCorrect": false
+   },
+   {
+    "text": "getViewByName()",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_03",
+  "explanation": "findViewById() is the only real Android SDK method to get a View reference by ID. All others don't exist.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 12,
+  "question": "Which property sets the distance between the content and the limits?",
+  "answers": [
+   {
+    "text": "size",
+    "isCorrect": false
+   },
+   {
+    "text": "margin",
+    "isCorrect": false
+   },
+   {
+    "text": "padding",
+    "isCorrect": true
+   },
+   {
+    "text": "width",
+    "isCorrect": false
+   },
+   {
+    "text": "height",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_05",
+  "explanation": "padding = distance between content and the View's border (inside). margin = distance from other Views (outside). height and width control dimensions. size doesn't exist.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 13,
+  "question": "The visual components from the res/layout directory from XML files must have the properties:",
+  "answers": [
+   {
+    "text": "android:id, android:layout_width, android:layout_height",
+    "isCorrect": true
+   },
+   {
+    "text": "android:id, android:width, android:height",
+    "isCorrect": false
+   },
+   {
+    "text": "android:layout_width, android:layout_height",
+    "isCorrect": false
+   },
+   {
+    "text": "android:width, android:height",
+    "isCorrect": false
+   },
+   {
+    "text": "android:id, android:layout_gravity",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_02 p22",
+  "explanation": "Any View in XML must have android:id (for reference), android:layout_width and android:layout_height (mandatory). android:width/height don't exist.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 14,
+  "question": "What elements are used for sending data between activities?",
+  "answers": [
+   {
+    "text": "onActivityResult() method from the Activity class",
+    "isCorrect": false
+   },
+   {
+    "text": "onSendingData() method from the Application class",
+    "isCorrect": false
+   },
+   {
+    "text": "overloading an operator for sending data",
+    "isCorrect": false
+   },
+   {
+    "text": "Bundle class",
+    "isCorrect": true
+   },
+   {
+    "text": "Intent class",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_03 p24-26",
+  "explanation": "Intent (communication vehicle) and Bundle (data container). onActivityResult() receives data back, doesn't send. onSendingData() and operator overloading don't exist in Android.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 15,
+  "question": "The class FragmentTransaction is responsible with:",
+  "answers": [
+   {
+    "text": "Managing fragments from activities",
+    "isCorrect": false
+   },
+   {
+    "text": "Animation effects from transitioning to a new fragment",
+    "isCorrect": false
+   },
+   {
+    "text": "Fragmentation operations (add, delete, replace)",
+    "isCorrect": true
+   },
+   {
+    "text": "Defining fragments (base class for fragments)",
+    "isCorrect": false
+   },
+   {
+    "text": "The interaction with fragments from activities",
+    "isCorrect": false
+   }
+  ],
+  "category": "Standard Android",
+  "explanation": "FragmentTransaction manages fragment operations: add(), remove(), replace() and commit(). It doesn't define fragments (that's the Fragment class).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 16,
+  "question": "The class that is used to display an information message for a specified duration:",
+  "answers": [
+   {
+    "text": "Toast",
+    "isCorrect": true
+   },
+   {
+    "text": "TimePickerDialog",
+    "isCorrect": false
+   },
+   {
+    "text": "ProgressDialog",
+    "isCorrect": false
+   },
+   {
+    "text": "Dialog",
+    "isCorrect": false
+   },
+   {
+    "text": "AlertDialog",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_03 (Toast)",
+  "explanation": "Toast displays a short message for a specified duration (LENGTH_SHORT or LENGTH_LONG). AlertDialog and Dialog require interaction. ProgressDialog shows progress. TimePickerDialog is for selecting time.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 17,
+  "question": "For uploading an XML file adherent to a menu we use the class:",
+  "answers": [
+   {
+    "text": "MenuInflater",
+    "isCorrect": true
+   },
+   {
+    "text": "Group",
+    "isCorrect": false
+   },
+   {
+    "text": "Menu",
+    "isCorrect": false
+   },
+   {
+    "text": "MenuItem",
+    "isCorrect": false
+   },
+   {
+    "text": "Item",
+    "isCorrect": false
+   }
+  ],
+  "category": "Standard Android",
+  "explanation": "MenuInflater 'inflates' an XML menu file into Menu objects. Used in onCreateOptionsMenu() with getMenuInflater().inflate(R.menu.my_menu, menu).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 18,
+  "question": "What property is necessary to be updated when upgrading the structure of a database?",
+  "answers": [
+   {
+    "text": "version",
+    "isCorrect": true
+   },
+   {
+    "text": "number",
+    "isCorrect": false
+   },
+   {
+    "text": "stage",
+    "isCorrect": false
+   },
+   {
+    "text": "iteration",
+    "isCorrect": false
+   },
+   {
+    "text": "level",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_10 p31-32",
+  "explanation": "The version field is passed to the SQLiteOpenHelper constructor. When you change the schema, increment version and Android automatically calls onUpgrade().",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 19,
+  "question": "For drawing gradients we use:",
+  "answers": [
+   {
+    "text": "Class Bitmap",
+    "isCorrect": false
+   },
+   {
+    "text": "Class Color",
+    "isCorrect": false
+   },
+   {
+    "text": "Class Gradient",
+    "isCorrect": false
+   },
+   {
+    "text": "A vector containing Color type objects",
+    "isCorrect": false
+   },
+   {
+    "text": "Derived classes from Shader class",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_11 p12-13",
+  "explanation": "From DMA_11 p12-13: ' Shader class and its derived forms : BitmapShader, LinearGradient, RadialGradient, SweepGradient, ComposeShader'. Class Gradient doesn't exist in Android SDK.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 20,
+  "question": "What statements are true about a SharedPreferences Android object?",
+  "answers": [
+   {
+    "text": "it needs to call commit at the end to save values",
+    "isCorrect": true
+   },
+   {
+    "text": "it is saved in the external memory",
+    "isCorrect": false
+   },
+   {
+    "text": "it is saved in the internal memory",
+    "isCorrect": true
+   },
+   {
+    "text": "it uses the delete method to delete values",
+    "isCorrect": false
+   },
+   {
+    "text": "it is using SharedPreferences.Editor to add values",
+    "isCorrect": true
+   },
+   {
+    "text": "it is using SharedPreferences.Builder to change values",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_10 p7",
+  "explanation": "commit() to save data ✅. Stored in internal memory ✅. SharedPreferences.Editor to add/change ✅. No SharedPreferences.Builder (❌) and delete method is remove(), not delete() (❌).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 21,
+  "question": "Which methods are used for calling the onDraw() method of a View?",
+  "answers": [
+   {
+    "text": "onDraw()",
+    "isCorrect": false
+   },
+   {
+    "text": "postInvalidate()",
+    "isCorrect": true
+   },
+   {
+    "text": "repaint()",
+    "isCorrect": false
+   },
+   {
+    "text": "drawing()",
+    "isCorrect": false
+   },
+   {
+    "text": "onRedraw()",
+    "isCorrect": false
+   },
+   {
+    "text": "invalidate()",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_11 p21",
+  "explanation": "invalidate() – from the main UI thread; postInvalidate() – from a background thread. Both trigger redrawing and the call to onDraw(). repaint(), drawing(), onRedraw() don't exist.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 22,
+  "question": "What class is used for translating geographic coordinates into street addresses and vice-versa?",
+  "answers": [
+   {
+    "text": "MapConverter",
+    "isCorrect": false
+   },
+   {
+    "text": "LocationProvider",
+    "isCorrect": false
+   },
+   {
+    "text": "Address",
+    "isCorrect": false
+   },
+   {
+    "text": "Geocoder",
+    "isCorrect": true
+   },
+   {
+    "text": "LocationManager",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_12 p17-18",
+  "explanation": "Geocoder does geocoding (address→coordinates) and reverse geocoding (coordinates→address). Address is the returned data model. LocationManager manages providers. MapConverter doesn't exist.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 23,
+  "question": "Which method needs to be called to be sure that the changes you have made to a SQLite database will be committed?",
+  "answers": [
+   {
+    "text": "SQLiteDatabase.getWritableDatabase()",
+    "isCorrect": false
+   },
+   {
+    "text": "SQLiteDatabase.setTransactionSuccessful()",
+    "isCorrect": true
+   },
+   {
+    "text": "SQLiteDatabase.beginTransaction()",
+    "isCorrect": false
+   },
+   {
+    "text": "SQLiteDatabase.endTransaction()",
+    "isCorrect": false
+   },
+   {
+    "text": "SQLiteDatabase.commitTransaction()",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_10 p29",
+  "explanation": "setTransactionSuccessful() – marks the transaction as clean. Without this call, endTransaction() performs a ROLLBACK. commitTransaction() doesn't exist.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 24,
+  "question": "What Android permissions are required for getting the most accurate location using a local provider?",
+  "answers": [
+   {
+    "text": "ACCESS_NETWORK_LOCATION",
+    "isCorrect": false
+   },
+   {
+    "text": "ACCESS_LOCATION",
+    "isCorrect": false
+   },
+   {
+    "text": "ACCESS_COARSE_LOCATION",
+    "isCorrect": true
+   },
+   {
+    "text": "ACCESS_FINE_LOCATION",
+    "isCorrect": true
+   },
+   {
+    "text": "READ_NETWORK_LOCATION",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_12 p5",
+  "explanation": "From DMA_12 p5: ' ACCESS_FINE_LOCATION and ACCESS_COARSE_LOCATION '. Both explicitly listed. ACCESS_NETWORK_LOCATION, ACCESS_LOCATION, READ_NETWORK_LOCATION don't exist in SDK.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 25,
+  "question": "Which location can't be used for storing SharedPreferences files?",
+  "answers": [
+   {
+    "text": "Remote storage",
+    "isCorrect": true
+   },
+   {
+    "text": "Private storage",
+    "isCorrect": false
+   },
+   {
+    "text": "Internal storage",
+    "isCorrect": false
+   },
+   {
+    "text": "Public storage",
+    "isCorrect": true
+   },
+   {
+    "text": "Cache memory",
+    "isCorrect": true
+   },
+   {
+    "text": "External storage",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_10 p6-7",
+  "explanation": "SharedPreferences is stored in private internal memory . Cannot store: Remote storage, Public storage, Cache memory, External storage. Private storage and Internal storage are exactly where it IS stored.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 26,
+  "question": "What statements are true regarding a Canvas object in Android?",
+  "answers": [
+   {
+    "text": "a Canvas is used to draw objects on top of it",
+    "isCorrect": true
+   },
+   {
+    "text": "a Canvas can be associated within Bitmap object",
+    "isCorrect": true
+   },
+   {
+    "text": "a Canvas can receive a ShapeDrawable object",
+    "isCorrect": false
+   },
+   {
+    "text": "a Canvas can be sent as a parameter in the onDraw() method",
+    "isCorrect": true
+   },
+   {
+    "text": "a Canvas is used to invalidate the view",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_11 p20-23",
+  "explanation": "Canvas has draw...() methods (a✅). Canvas(Bitmap) constructor (b✅). onDraw(Canvas canvas) – Canvas is parameter (d✅). ShapeDrawable is drawn ON Canvas, not the other way (c❌). invalidate() is a View method, not Canvas (e❌).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 27,
+  "question": "What are the true statements about an Android Activity?",
+  "answers": [
+   {
+    "text": "The associated XML file is stored under res/xml",
+    "isCorrect": false
+   },
+   {
+    "text": "It has an associated XML file",
+    "isCorrect": true
+   },
+   {
+    "text": "Must be declared in AndroidManifest.xml",
+    "isCorrect": true
+   },
+   {
+    "text": "It is used for running background threads",
+    "isCorrect": false
+   },
+   {
+    "text": "The activity's UI is stored under res/layout",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_03 p5, DMA_02 p23",
+  "explanation": "Activity has an associated visual window (b✅). Declared in AndroidManifest.xml (c✅). UI is in res/layout , NOT res/xml (e✅). Background threads = Service/WorkManager (d❌).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 28,
+  "question": "What one can use in Android for late binding of the UI?",
+  "answers": [
+   {
+    "text": "fragment",
+    "isCorrect": false
+   },
+   {
+    "text": "include",
+    "isCorrect": false
+   },
+   {
+    "text": "view stub",
+    "isCorrect": true
+   },
+   {
+    "text": "replace",
+    "isCorrect": false
+   },
+   {
+    "text": "merge",
+    "isCorrect": false
+   }
+  ],
+  "category": "Standard Android",
+  "explanation": "ViewStub is an invisible, zero-size View used for lazy layout inflation. Inflated only when needed, saving resources at startup.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 29,
+  "question": "The graphical interface/The GUI:",
+  "answers": [
+   {
+    "text": "is implemented only in C++",
+    "isCorrect": false
+   },
+   {
+    "text": "is implemented only using XML files",
+    "isCorrect": false
+   },
+   {
+    "text": "is implemented only through code",
+    "isCorrect": false
+   },
+   {
+    "text": "is implemented through code and through XML files",
+    "isCorrect": true
+   },
+   {
+    "text": "is implemented only using dedicated visual editor",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_05 p4",
+  "explanation": "GUI is implemented BOTH through Java code AND XML files. No 'only' option is correct.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 30,
+  "question": "For the following snippet of code, choose the correct statement that allows the user to update the content of the listView as he adds new objects to the collection.",
+  "answers": [
+   {
+    "text": "listView.notifyDataSetChanged()",
+    "isCorrect": false
+   },
+   {
+    "text": "adapter.notify()",
+    "isCorrect": false
+   },
+   {
+    "text": "listView.notify()",
+    "isCorrect": false
+   },
+   {
+    "text": "adapter.notifyDataSetChanged()",
+    "isCorrect": true
+   }
+  ],
+  "category": "Standard Android (Adapter)",
+  "explanation": "adapter.notifyDataSetChanged() notifies the adapter that data changed and ListView must redraw. notifyDataSetChanged() is an adapter method, NOT a ListView method. adapter.notify() doesn't exist.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 31,
+  "question": "What are the true statements about an Android Activity? (variant 2)",
+  "answers": [
+   {
+    "text": "The associated XML file is stored under res/xml",
+    "isCorrect": false
+   },
+   {
+    "text": "It has an associated XML file",
+    "isCorrect": true
+   },
+   {
+    "text": "Must be declared in AndroidManifest.xml",
+    "isCorrect": true
+   },
+   {
+    "text": "It is used for running background threads",
+    "isCorrect": false
+   },
+   {
+    "text": "The activity's UI is stored under res/layout",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_03 p5, DMA_02 p23",
+  "explanation": "Activity has associated window (b✅). Declared in AndroidManifest.xml (c✅). UI in res/layout (e✅, a❌). Background = Service/WorkManager (d❌).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 32,
+  "question": "To restore the status of an activity, use the Bundle parameter from:",
+  "answers": [
+   {
+    "text": "onRestoreInstanceState()",
+    "isCorrect": false
+   },
+   {
+    "text": "onSaveInstanceState()",
+    "isCorrect": false
+   },
+   {
+    "text": "onCreate() or onSaveInstanceState()",
+    "isCorrect": false
+   },
+   {
+    "text": "onCreate() or onRestoreInstanceState()",
+    "isCorrect": true
+   },
+   {
+    "text": "onCreate()",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_03 p7",
+  "explanation": "State can be restored in onRestoreInstanceState() or in onCreate() via the savedInstanceState Bundle. Both are valid restoration points.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 33,
+  "question": "Android apps are:",
+  "answers": [
+   {
+    "text": "Java applications incompatible with Java SE",
+    "isCorrect": true
+   },
+   {
+    "text": "Java applications compatible with Java SE",
+    "isCorrect": false
+   },
+   {
+    "text": "Java applications compatible with Windows",
+    "isCorrect": false
+   },
+   {
+    "text": "C++ applications incompatible with Java",
+    "isCorrect": false
+   },
+   {
+    "text": "Java applications compatible with Java EE",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_02 p28",
+  "explanation": "From DMA_02 p28: Android uses Dalvik VM with .dex bytecode, not compatible with Java SE . Android uses its own virtual machine.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 34,
+  "question": "The transmission of a global message with priority is done with the method:",
+  "answers": [
+   {
+    "text": "sendOrderedBroadcast()",
+    "isCorrect": true
+   },
+   {
+    "text": "sendOrderedIntent()",
+    "isCorrect": false
+   },
+   {
+    "text": "sendBroadcast()",
+    "isCorrect": false
+   },
+   {
+    "text": "sendPriorityBroadcast()",
+    "isCorrect": false
+   },
+   {
+    "text": "sendPriorityIntent()",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_03 p21",
+  "explanation": "sendOrderedBroadcast() sends to one receiver at a time which can pass or block it. sendBroadcast() sends to all simultaneously. sendOrderedIntent(), sendPriorityBroadcast() don't exist.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 35,
+  "question": "For the following snippet of code choose the correct statements that are used for storing the birth date into a SharedPreference file.",
+  "answers": [
+   {
+    "text": "editor.apply()",
+    "isCorrect": true
+   },
+   {
+    "text": "editor.putDate(birthDate)",
+    "isCorrect": false
+   },
+   {
+    "text": "editor.save()",
+    "isCorrect": false
+   },
+   {
+    "text": "editor.putString(\"BIRTHDATE\", new SimpleDateFormat(\"dd-MM-yyyy\").format(birthDate));",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_10 p7 + Standard",
+  "explanation": "editor.putString() stores the date as a String (SimpleDateFormat). editor.apply() saves asynchronously. editor.putDate() and editor.save() don't exist.",
+  "code": "editor.putString(\"BIRTHDATE\", new SimpleDateFormat(\"dd-MM-yyyy\").format(birthDate));\neditor.apply();",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 36,
+  "question": "Which are valid mechanisms of parsing XML files in Android?",
+  "answers": [
+   {
+    "text": "an hierarchical structure is created in memory",
+    "isCorrect": true
+   },
+   {
+    "text": "receiving callbacks when notifications are triggered",
+    "isCorrect": true
+   },
+   {
+    "text": "nodes are handled in lists of nodes",
+    "isCorrect": true
+   },
+   {
+    "text": "using inverse order of events",
+    "isCorrect": true
+   },
+   {
+    "text": "sequential parsing of the XML file",
+    "isCorrect": true
+   },
+   {
+    "text": "events are directly managed",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_08 p14-15",
+  "explanation": "DOM = hierarchical structure (a✅). SAX = callbacks (b✅). DOM = nodes in lists (c✅). SAX = inverse order events (d✅). SAX+XMLPull = sequential (e✅). XMLPull = direct events (f✅). ALL are correct.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 37,
+  "question": "Which is the class used for defining gradients?",
+  "answers": [
+   {
+    "text": "Shader",
+    "isCorrect": true
+   },
+   {
+    "text": "Paint",
+    "isCorrect": false
+   },
+   {
+    "text": "Gradient",
+    "isCorrect": false
+   },
+   {
+    "text": "ColorGradient",
+    "isCorrect": false
+   },
+   {
+    "text": "Pixel",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_11 p12",
+  "explanation": "Shader and its derived forms: BitmapShader, LinearGradient, RadialGradient, SweepGradient, ComposeShader. Paint uses Shader via setShader(). Gradient and ColorGradient don't exist in SDK.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 38,
+  "question": "A LinearLayout container allows you to add components:",
+  "answers": [
+   {
+    "text": "Horizontally",
+    "isCorrect": false
+   },
+   {
+    "text": "Vertically and horizontally at the same time",
+    "isCorrect": false
+   },
+   {
+    "text": "On a single position",
+    "isCorrect": false
+   },
+   {
+    "text": "Vertically or horizontally",
+    "isCorrect": true
+   },
+   {
+    "text": "Vertically",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_05 p8",
+  "explanation": "LinearLayout allows orientation: Horizontal OR Vertical (not simultaneously). Set with android:orientation=\"horizontal\" or \"vertical\".",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 39,
+  "question": "Which of the following controls can be used for multiple selections?",
+  "answers": [
+   {
+    "text": "Spinner",
+    "isCorrect": false
+   },
+   {
+    "text": "AutoCompleteTextView",
+    "isCorrect": false
+   },
+   {
+    "text": "CheckBox",
+    "isCorrect": true
+   },
+   {
+    "text": "RadioButton",
+    "isCorrect": false
+   },
+   {
+    "text": "ListView",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_05 p12 + DMA_06 p8",
+  "explanation": "CheckBox = 'A button used for multiple selection'. ListView with simple_list_item_multiple_choice supports multiple selection. Spinner = single. RadioButton = exclusive.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 40,
+  "question": "What property is used for centering the control inside the parent?",
+  "answers": [
+   {
+    "text": "android:layout_align",
+    "isCorrect": false
+   },
+   {
+    "text": "android:layout_middle",
+    "isCorrect": false
+   },
+   {
+    "text": "android:layout_gravity",
+    "isCorrect": true
+   },
+   {
+    "text": "android:layout_float",
+    "isCorrect": false
+   },
+   {
+    "text": "android:layout_center",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_05 (layout_gravity)",
+  "explanation": "android:layout_gravity positions the View relative to its parent (e.g., center, right, bottom). layout_align, layout_middle, layout_float, layout_center don't exist in SDK.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 41,
+  "question": "What is the kernel of the Android OS?",
+  "answers": [
+   {
+    "text": "Microsoft",
+    "isCorrect": false
+   },
+   {
+    "text": "Linux",
+    "isCorrect": true
+   },
+   {
+    "text": "Windows",
+    "isCorrect": false
+   },
+   {
+    "text": "iOS",
+    "isCorrect": false
+   },
+   {
+    "text": "Java",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_02 p12",
+  "explanation": "From DMA_02 p12: 'Powered by Linux 2.6.x/3.x kernel '. Android is based on the Linux kernel.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 42,
+  "question": "The implementation of the default action of interaction with a Button object is done through the interface:",
+  "answers": [
+   {
+    "text": "View.OnTouchListener",
+    "isCorrect": false
+   },
+   {
+    "text": "View.OnClickListener",
+    "isCorrect": true
+   },
+   {
+    "text": "View.OnKeyListener",
+    "isCorrect": false
+   },
+   {
+    "text": "View.OnMouseListener",
+    "isCorrect": false
+   },
+   {
+    "text": "View.On",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_05 p21-22",
+  "explanation": "View.OnClickListener → onClick() → setOnClickListener(). This is the standard interface for Button click. OnTouchListener is for touch gestures. OnMouseListener doesn't exist in Android.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 43,
+  "question": "Which template is used by the AutoCompleteTextView adapter?",
+  "answers": [
+   {
+    "text": "simple_dropdown_item_1line",
+    "isCorrect": true
+   },
+   {
+    "text": "simple_spinner_item",
+    "isCorrect": false
+   },
+   {
+    "text": "simple_selectable_list_item",
+    "isCorrect": false
+   },
+   {
+    "text": "simple_list_item_1",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_06 p8 + Standard",
+  "explanation": "android.R.layout.simple_dropdown_item_1line is the standard template for AutoCompleteTextView. simple_spinner_item is for Spinner. simple_list_item_1 is for ListView.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 44,
+  "question": "Given the following snippet of code, what additional changes must be made in order to store the field birthdate?",
+  "answers": [
+   {
+    "text": "The field must have the annotation @TypeConverters",
+    "isCorrect": true
+   },
+   {
+    "text": "Methods for providing Date to String and String to Date conversion must be implemented",
+    "isCorrect": true
+   },
+   {
+    "text": "Conversion methods must have specific annotation @TypeConverter",
+    "isCorrect": true
+   },
+   {
+    "text": "The field must have the annotation @DateConverter",
+    "isCorrect": false
+   },
+   {
+    "text": "The database connection must be annotated with @DateConverter",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_10 p46",
+  "explanation": "Need: @TypeConverters on class/field (a✅), Date↔String conversion methods (b✅), @TypeConverter on each method (c✅). @DateConverter doesn't exist (d,e❌).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 45,
+  "question": "Which are the intent actions used for dialing a phone number?",
+  "answers": [
+   {
+    "text": "ACTION_DIAL",
+    "isCorrect": true
+   },
+   {
+    "text": "ACTION_RING",
+    "isCorrect": false
+   },
+   {
+    "text": "ACTION_CALL",
+    "isCorrect": true
+   },
+   {
+    "text": "ACTION_PHONE",
+    "isCorrect": false
+   },
+   {
+    "text": "ACTION_VIEW",
+    "isCorrect": false
+   },
+   {
+    "text": "ACTION_ANSWER",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_03 p30,32",
+  "explanation": "ACTION_DIAL opens the dialer (without calling). ACTION_CALL calls directly (requires CALL_PHONE permission). ACTION_RING, ACTION_PHONE, ACTION_ANSWER don't exist.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 46,
+  "question": "Which statements are correct for the following file description? {\"item\":[{\"name\":\"Popescu\"},{\"name\":\"Ionescu\"}]}",
+  "answers": [
+   {
+    "text": "a json object containing a property name with value Popescu",
+    "isCorrect": false
+   },
+   {
+    "text": "a json object containing a property item with values name, Popescu and Ionescu",
+    "isCorrect": false
+   },
+   {
+    "text": "json array containing a json object with property item and values Popescu and Ionescu",
+    "isCorrect": false
+   },
+   {
+    "text": "a json object containing a property item with an array of json objects",
+    "isCorrect": true
+   },
+   {
+    "text": "a json array containing one single element",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_08 p27",
+  "explanation": "{ } = JSON object, [ ] = array. Structure: JSON object (outer brace) with property 'item' containing an array of JSON objects (d✅).",
+  "code": "{\"item\":[{\"name\":\"Popescu\"},{\"name\":\"Ionescu\"}]}",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 47,
+  "question": "It is not a component of android apps:",
+  "answers": [
+   {
+    "text": "Message receivers",
+    "isCorrect": false
+   },
+   {
+    "text": "Activities",
+    "isCorrect": false
+   },
+   {
+    "text": "Content providers",
+    "isCorrect": false
+   },
+   {
+    "text": "Services",
+    "isCorrect": false
+   },
+   {
+    "text": "Messages (Intent class)",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_03 p4",
+  "explanation": "Components are: Activities, Services, Content providers, Message receivers (BroadcastReceiver). Intent is a communication mechanism, NOT an app component itself.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 48,
+  "question": "Which is a correct description of an Android activity?",
+  "answers": [
+   {
+    "text": "a component that have an associated view in the application",
+    "isCorrect": true
+   },
+   {
+    "text": "a component exactly as an event trigger",
+    "isCorrect": false
+   },
+   {
+    "text": "a class that is used to control the GUI",
+    "isCorrect": true
+   },
+   {
+    "text": "a component of which description is set in AndroidManifest.xml file",
+    "isCorrect": true
+   },
+   {
+    "text": "just a visual xml component of an Android application",
+    "isCorrect": false
+   },
+   {
+    "text": "used for managing the building process of an app",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_03 p5, DMA_02 p23",
+  "explanation": "Associated with application's windows (a✅). Controls GUI (c✅). Declared in AndroidManifest.xml (d✅). 'event trigger' = BroadcastReceiver (b❌). 'just visual xml' incomplete (e❌). 'build process' = Gradle (f❌).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 49,
+  "question": "Which of the following storage classes are valid in an SQLite database?",
+  "answers": [
+   {
+    "text": "INTEGER",
+    "isCorrect": true
+   },
+   {
+    "text": "NULL",
+    "isCorrect": true
+   },
+   {
+    "text": "BLOB",
+    "isCorrect": true
+   },
+   {
+    "text": "STRING",
+    "isCorrect": false
+   },
+   {
+    "text": "REAL",
+    "isCorrect": true
+   },
+   {
+    "text": "TEXT",
+    "isCorrect": true
+   },
+   {
+    "text": "DATETIME",
+    "isCorrect": false
+   },
+   {
+    "text": "BOOLEAN",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_10 p15",
+  "explanation": "Supported data types: INTEGER, REAL, TEXT, BLOB, NULL . Exactly 5 native types. STRING, DATETIME, BOOLEAN don't exist as native SQLite types.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 50,
+  "question": "For the following snippet of code choose the correct statements.",
+  "answers": [
+   {
+    "text": "will trigger a compile error",
+    "isCorrect": true
+   },
+   {
+    "text": "object carte is not correctly initialized",
+    "isCorrect": false
+   },
+   {
+    "text": "instances of Carte can't be sent between activities",
+    "isCorrect": true
+   },
+   {
+    "text": "the code will trigger a runtime exception",
+    "isCorrect": false
+   },
+   {
+    "text": "the Intent object is not correctly initialized",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_06 p29-32",
+  "explanation": "If class Carte doesn't implement Serializable or Parcelable, putExtra() causes a compile error (a✅). Cause: instances of Carte cannot be sent without serialization (c✅).",
+  "code": "Intent intent = new Intent(this, AltaActivitate.class);\nintent.putExtra(\"sendBook\", carte);",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 51,
+  "question": "What does the GeofencingClient need to be initialized?",
+  "answers": [
+   {
+    "text": "geofencingClient = LocationProvider.getGeofencingClient(this)",
+    "isCorrect": false
+   },
+   {
+    "text": "geofencingClient = LocationServices.getGeofencingClient(this)",
+    "isCorrect": true
+   },
+   {
+    "text": "a GeofencingRequest object and a GeofencingResult object",
+    "isCorrect": false
+   },
+   {
+    "text": "a GeofencingRequest object and a PendingIntent object",
+    "isCorrect": true
+   }
+  ],
+  "category": "Standard Android (Geofencing)",
+  "explanation": "LocationServices.getGeofencingClient(this) initializes the client. Needs GeofencingRequest (defines geofences) and PendingIntent (what executes when triggered). GeofencingResult doesn't exist.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 52,
+  "question": "Which column should be selected when using a SimpleCursorAdapter object?",
+  "answers": [
+   {
+    "text": "_id",
+    "isCorrect": true
+   },
+   {
+    "text": "None",
+    "isCorrect": false
+   },
+   {
+    "text": "_count",
+    "isCorrect": false
+   },
+   {
+    "text": "_name",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_10 p38",
+  "explanation": "The _id column is required for CursorAdapter. SimpleCursorAdapter requires the _id column in the query to work correctly with the list.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 53,
+  "question": "GridView is a:",
+  "answers": [
+   {
+    "text": "This class does not exist",
+    "isCorrect": false
+   },
+   {
+    "text": "Control used for showing the table view",
+    "isCorrect": false
+   },
+   {
+    "text": "Container used for tabular display of content",
+    "isCorrect": true
+   },
+   {
+    "text": "Container dedicated for showing images",
+    "isCorrect": false
+   },
+   {
+    "text": "Control dedicated for showing images",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_05 p16",
+  "explanation": "GridView is a container (extends AdapterView) for tabular display using rows and columns. Not dedicated exclusively to images.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 54,
+  "question": "In the AsyncTask class, method ________ is NOT executed in the main execution thread:",
+  "answers": [
+   {
+    "text": "onProgressUpdate()",
+    "isCorrect": false
+   },
+   {
+    "text": "onPostExecute()",
+    "isCorrect": false
+   },
+   {
+    "text": "All methods execute on the main thread",
+    "isCorrect": false
+   },
+   {
+    "text": "doInBackground()",
+    "isCorrect": true
+   },
+   {
+    "text": "onPreExecute()",
+    "isCorrect": false
+   }
+  ],
+  "category": "Standard Android (AsyncTask)",
+  "explanation": "doInBackground() is the ONLY AsyncTask method that runs on background thread. onPreExecute(), onPostExecute(), onProgressUpdate() run on UI thread.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 55,
+  "question": "What map type is not valid?",
+  "answers": [
+   {
+    "text": "Hybrid",
+    "isCorrect": false
+   },
+   {
+    "text": "Terrain",
+    "isCorrect": false
+   },
+   {
+    "text": "Native",
+    "isCorrect": true
+   },
+   {
+    "text": "Normal",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_12 p23,28",
+  "explanation": "Valid map types: MAP_TYPE_NORMAL, MAP_TYPE_SATELLITE, MAP_TYPE_TERRAIN, MAP_TYPE_HYBRID. Native doesn't exist as a map type in Google Maps Android API.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 56,
+  "question": "A class derived from ContentProvider is implemented for data sharing between applications. Which method is not specific to it:",
+  "answers": [
+   {
+    "text": "Delete()",
+    "isCorrect": false
+   },
+   {
+    "text": "Insert()",
+    "isCorrect": false
+   },
+   {
+    "text": "Erase()",
+    "isCorrect": true
+   },
+   {
+    "text": "Query()",
+    "isCorrect": false
+   },
+   {
+    "text": "Update()",
+    "isCorrect": false
+   }
+  ],
+  "category": "Standard Android (ContentProvider)",
+  "explanation": "ContentProvider methods: query(), insert(), update(), delete(), getType(). Erase() doesn't exist in ContentProvider API. The delete method is called delete() with a lowercase 'd'.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 57,
+  "question": "Usually, icons associated with an application are stored in the directory:",
+  "answers": [
+   {
+    "text": "res/bitmaps",
+    "isCorrect": false
+   },
+   {
+    "text": "res/raw",
+    "isCorrect": false
+   },
+   {
+    "text": "res/icons",
+    "isCorrect": false
+   },
+   {
+    "text": "res/drawable",
+    "isCorrect": true
+   },
+   {
+    "text": "res/anim",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_02 p22",
+  "explanation": "res/drawable is the directory for images and icons. res/raw is for raw files. res/bitmaps, res/icons don't exist. res/anim is for animations.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 58,
+  "question": "What do you need to read data from a Firebase database?",
+  "answers": [
+   {
+    "text": "a ReadDatabaseListener attached to the FirebaseDatabase to provide a snapshot of the database",
+    "isCorrect": false
+   },
+   {
+    "text": "a FirebaseDatabase object initialized with a provided database path",
+    "isCorrect": false
+   },
+   {
+    "text": "a ReadDatabaseListener attached to the DatabaseReference to provide a snapshot of the database",
+    "isCorrect": false
+   },
+   {
+    "text": "a DatabaseReference object initialized with a provided database path",
+    "isCorrect": true
+   },
+   {
+    "text": "a ValueEventListener attached to the DatabaseReference to provide a snapshot of the database",
+    "isCorrect": true
+   }
+  ],
+  "category": "Standard Android (Firebase)",
+  "explanation": "DatabaseReference (d✅) — reference to the DB path. ValueEventListener (e✅) — listens and returns DataSnapshot. Both needed. ReadDatabaseListener doesn't exist in Firebase SDK.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 59,
+  "question": "The method is used to use a custom property file (name provided by the programmer):",
+  "answers": [
+   {
+    "text": "getSharedPreferencesFile()",
+    "isCorrect": false
+   },
+   {
+    "text": "getPreferencesFile()",
+    "isCorrect": false
+   },
+   {
+    "text": "getSharedPreferences()",
+    "isCorrect": true
+   },
+   {
+    "text": "getPreferences()",
+    "isCorrect": false
+   },
+   {
+    "text": "getDefaultSharedPreferences()",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_10 p7",
+  "explanation": "getSharedPreferences() accepts a filename specified by the programmer. getPreferences() uses the Activity name automatically. getDefaultSharedPreferences() uses the package name.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 60,
+  "question": "What other controls can be used to simulate the behaviour of a RadioButton in a RadioGroup?",
+  "answers": [
+   {
+    "text": "CheckBox",
+    "isCorrect": true
+   },
+   {
+    "text": "Switch",
+    "isCorrect": true
+   },
+   {
+    "text": "Button",
+    "isCorrect": false
+   },
+   {
+    "text": "ToggleButton",
+    "isCorrect": true
+   },
+   {
+    "text": "Chip",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_05 p12",
+  "explanation": "ToggleButton = 'Two states button' (d✅). CheckBox = checked/unchecked state (a✅). Switch = 'Also a two states button (left-right)' (b✅). Chip doesn't appear in course (e❌). Button has no persistent state (c❌).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 61,
+  "question": "Which is the first method called when instantiating an Activity?",
+  "answers": [
+   {
+    "text": "onInitialization",
+    "isCorrect": false
+   },
+   {
+    "text": "onInit",
+    "isCorrect": false
+   },
+   {
+    "text": "onBuild",
+    "isCorrect": false
+   },
+   {
+    "text": "onTrigger",
+    "isCorrect": false
+   },
+   {
+    "text": "onStart",
+    "isCorrect": false
+   },
+   {
+    "text": "onCreate",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_03 p13",
+  "explanation": "'Entire lifetime – everything that happens between the initial call to onCreate() and the onDestroy()'. onCreate() is the FIRST callback in the Activity lifecycle.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 62,
+  "question": "Which methods are used for initializing JSON objects?",
+  "answers": [
+   {
+    "text": "getObjectFromJSON()",
+    "isCorrect": false
+   },
+   {
+    "text": "getObject()",
+    "isCorrect": false
+   },
+   {
+    "text": "getJSONObject()",
+    "isCorrect": true
+   },
+   {
+    "text": "getJSONArray()",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_08 p29",
+  "explanation": "JSONObject has getJSONArray() and getJSONObject() . Used to extract arrays and JSON objects. getObjectFromJSON() and getObject() don't exist.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 63,
+  "question": "Widget type apps:",
+  "answers": [
+   {
+    "text": "Includes windows that are attached to the screen",
+    "isCorrect": true
+   },
+   {
+    "text": "In the process of the host app",
+    "isCorrect": false
+   },
+   {
+    "text": "Are standalone applications",
+    "isCorrect": false
+   },
+   {
+    "text": "Can't be developed by independent programmers, they are system apps",
+    "isCorrect": false
+   },
+   {
+    "text": "Use RemoteView type objects for showing the user interface",
+    "isCorrect": true
+   }
+  ],
+  "category": "Standard Android (Widgets)",
+  "explanation": "Android Widgets are windows attached to the home screen (a✅) and use RemoteViews for the visual interface (e✅). Anyone can develop them (d❌).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 64,
+  "question": "The type sensor is used to detect the movement of the mobile device on the 3 axes:",
+  "answers": [
+   {
+    "text": "Magnetometer (compass)",
+    "isCorrect": false
+   },
+   {
+    "text": "Ambiental",
+    "isCorrect": false
+   },
+   {
+    "text": "GPS (Global Positioning System)",
+    "isCorrect": false
+   },
+   {
+    "text": "Accelerometer",
+    "isCorrect": true
+   },
+   {
+    "text": "Proximity",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_02 p33",
+  "explanation": "Accelerometer detects movement on 3 axes. Magnetometer = compass (direction). GPS = location. Proximity sensor = distance from objects. Ambiental = ambient light.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 65,
+  "question": "For opening a web browser an Intent is initialized with the action:",
+  "answers": [
+   {
+    "text": "ACTION_DIAL",
+    "isCorrect": false
+   },
+   {
+    "text": "ACTION_EDIT",
+    "isCorrect": false
+   },
+   {
+    "text": "ACTION_PICK",
+    "isCorrect": false
+   },
+   {
+    "text": "ACTION_VIEW",
+    "isCorrect": true
+   },
+   {
+    "text": "ACTION_CALL",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_03 p30",
+  "explanation": "new Intent(Intent. ACTION_VIEW , Uri.parse(\"http://www.google.com\")). ACTION_VIEW with an http URI opens the browser. ACTION_DIAL is for phone. ACTION_CALL calls directly.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 66,
+  "question": "Which property sets the distance between the content and the boundaries of a controller?",
+  "answers": [
+   {
+    "text": "height",
+    "isCorrect": false
+   },
+   {
+    "text": "margin",
+    "isCorrect": false
+   },
+   {
+    "text": "width",
+    "isCorrect": false
+   },
+   {
+    "text": "size",
+    "isCorrect": false
+   },
+   {
+    "text": "padding",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_05",
+  "explanation": "padding = space between content and the View's border (inside). margin = external space from other Views. height and width = dimensions. size doesn't exist.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 67,
+  "question": "For inserting a new record in a SQLiteDatabase table:",
+  "answers": [
+   {
+    "text": "rawQuery()",
+    "isCorrect": false
+   },
+   {
+    "text": "execSQL()",
+    "isCorrect": false
+   },
+   {
+    "text": "insert() or execSQL()",
+    "isCorrect": true
+   },
+   {
+    "text": "insert() or rawQuery()",
+    "isCorrect": false
+   },
+   {
+    "text": "insert()",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_10 p19,24-25",
+  "explanation": "Both can insert: insert() (structured method) or execSQL() with raw SQL (INSERT INTO...). rawQuery() is for SELECT.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 68,
+  "question": "Inside any method of an Activity class, the pointer this is referred to as a:",
+  "answers": [
+   {
+    "text": "ViewGroup",
+    "isCorrect": false
+   },
+   {
+    "text": "Application",
+    "isCorrect": false
+   },
+   {
+    "text": "Component",
+    "isCorrect": false
+   },
+   {
+    "text": "View",
+    "isCorrect": false
+   },
+   {
+    "text": "Intent",
+    "isCorrect": false
+   },
+   {
+    "text": "Context",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_03 p9",
+  "explanation": "Activity extends Context . Inside an Activity, this refers to the Activity which extends Context. Frequently used as parameter where a Context is required.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 69,
+  "question": "Obtaining a reference to a file associated with the data directory external to the application is done with the method:",
+  "answers": [
+   {
+    "text": "getExternalStorageState()",
+    "isCorrect": false
+   },
+   {
+    "text": "getExternalStoragePublicDirectory()",
+    "isCorrect": false
+   },
+   {
+    "text": "getRootDirectory()",
+    "isCorrect": false
+   },
+   {
+    "text": "getFilesDir()",
+    "isCorrect": false
+   },
+   {
+    "text": "getExternalFilesDir()",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_10 p9",
+  "explanation": "getExternalFilesDir() returns the app's private external directory. getExternalStoragePublicDirectory() returns the public external directory. getFilesDir() = internal.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 70,
+  "question": "What color palette is used for setting transparency?",
+  "answers": [
+   {
+    "text": "RGB with blending",
+    "isCorrect": false
+   },
+   {
+    "text": "CMYK",
+    "isCorrect": false
+   },
+   {
+    "text": "BOR",
+    "isCorrect": false
+   },
+   {
+    "text": "RGB",
+    "isCorrect": false
+   },
+   {
+    "text": "RGB with bleeding",
+    "isCorrect": false
+   },
+   {
+    "text": "ARGB",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_11 p10",
+  "explanation": "ARGB : argb(a, r, g, b) and '#AARRGGBB'. The A = Alpha component controls transparency (0=fully transparent, 255=fully opaque). RGB has no transparency channel.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 71,
+  "question": "Which is the method used for stopping the execution of an Android activity?",
+  "answers": [
+   {
+    "text": "endProcess()",
+    "isCorrect": false
+   },
+   {
+    "text": "stopSelf()",
+    "isCorrect": false
+   },
+   {
+    "text": "terminate()",
+    "isCorrect": false
+   },
+   {
+    "text": "kill()",
+    "isCorrect": false
+   },
+   {
+    "text": "finish()",
+    "isCorrect": true
+   },
+   {
+    "text": "endActivity(int requestCode)",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_03 p13",
+  "explanation": "finish() stops the current Activity, removes it from the Back Stack and triggers onPause→onStop→onDestroy. stopSelf() is for Services. terminate(), kill(), endProcess() don't exist on Activity.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 72,
+  "question": "Given the following sequence for a json content, what are the correct statements to display the message from field description at the console?",
+  "answers": [
+   {
+    "text": "String message = new JSONObject(json).getJSONArray(\"labels\").getJSONObject(0).getString(\"description\"); Log.i(\"Parser\", message);",
+    "isCorrect": true
+   },
+   {
+    "text": "String message = new getJSONArray(json).getJSONObject(0).getJSONObject(\"labels\").getString(\"description\");",
+    "isCorrect": false
+   },
+   {
+    "text": "String message = new JSONObject(json).getJSONObject(\"labels\").getJSONObject(0).getString(\"description\");",
+    "isCorrect": false
+   },
+   {
+    "text": "Toast.makeToast(getApplicationContext(), message, Toast.LENGHT_LONG).show();",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_08 p29-30",
+  "explanation": "JSONObject(json) parses JSON. getJSONArray(\"labels\") extracts array. getJSONObject(0) first element. getString(\"description\") field value. Log.i() prints to console. Toast.makeToast() doesn't exist (it's makeText).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 73,
+  "question": "The access to personal info (contacts and calendar) is done using:",
+  "answers": [
+   {
+    "text": "Dedicated classes, specifically implemented",
+    "isCorrect": false
+   },
+   {
+    "text": "Files",
+    "isCorrect": false
+   },
+   {
+    "text": "Databases",
+    "isCorrect": false
+   },
+   {
+    "text": "Dynamic collection of data",
+    "isCorrect": false
+   },
+   {
+    "text": "Content providers",
+    "isCorrect": true
+   }
+  ],
+  "category": "Standard Android (ContentProvider)",
+  "explanation": "Content Providers are the Android mechanism for accessing shared data between apps, including contacts (ContactsContract) and calendar (CalendarContract).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 74,
+  "question": "When receiving a message within a BroadcastReceiver object, the method used is:",
+  "answers": [
+   {
+    "text": "onUpdate()",
+    "isCorrect": false
+   },
+   {
+    "text": "onStart()",
+    "isCorrect": false
+   },
+   {
+    "text": "onReceive()",
+    "isCorrect": true
+   },
+   {
+    "text": "onIntentReceived()",
+    "isCorrect": false
+   },
+   {
+    "text": "onMessageReceived()",
+    "isCorrect": false
+   }
+  ],
+  "category": "Standard Android (BroadcastReceiver)",
+  "explanation": "onReceive(Context context, Intent intent) is the only abstract method in BroadcastReceiver that you must implement. Automatically called when broadcast is received.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 75,
+  "question": "Which is the location where SharedPreferences files are stored?",
+  "answers": [
+   {
+    "text": "External storage",
+    "isCorrect": false
+   },
+   {
+    "text": "Cache memory",
+    "isCorrect": false
+   },
+   {
+    "text": "Internal storage",
+    "isCorrect": true
+   },
+   {
+    "text": "Remote storage",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_10 p6",
+  "explanation": "SharedPreferences is stored in internal memory in the app's private directory (/data/data/package_name/shared_prefs/). Not accessible without root.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 76,
+  "question": "What is a correct statement about the R.java class in an Android project:",
+  "answers": [
+   {
+    "text": "can be created by the user to include resources",
+    "isCorrect": false
+   },
+   {
+    "text": "is a generated source file with resource identifiers",
+    "isCorrect": true
+   },
+   {
+    "text": "can be created by the user to include Android components",
+    "isCorrect": false
+   },
+   {
+    "text": "R.java class doesn't exist",
+    "isCorrect": false
+   },
+   {
+    "text": "is a generated source file with Android components",
+    "isCorrect": false
+   },
+   {
+    "text": "it is used to access different sets of resources",
+    "isCorrect": true
+   },
+   {
+    "text": "R.java class is not mandatory",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_02 p22",
+  "explanation": "R.java is auto-generated by build tools (b✅) and used to access resources via identifiers (f✅). Cannot be created manually. It's mandatory. Doesn't contain 'Android components' but resource IDs.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 77,
+  "question": "The properties of a control cannot be modified through:",
+  "answers": [
+   {
+    "text": "postExecute(…) method from AsyncTask class",
+    "isCorrect": false
+   },
+   {
+    "text": "run() method from Thread class",
+    "isCorrect": true
+   },
+   {
+    "text": "post(Runnable) parameter method from View class",
+    "isCorrect": false
+   },
+   {
+    "text": "runOnUIThread(Runnable) parameter method from Activity class",
+    "isCorrect": false
+   },
+   {
+    "text": "postDelayed(Runnable, long) parameter method from View class",
+    "isCorrect": false
+   }
+  ],
+  "category": "Standard Android (AsyncTask/Thread)",
+  "explanation": "run() from Thread runs on background thread → CANNOT modify UI. Others run on UI thread: postExecute() (AsyncTask UI), post(Runnable) on View, runOnUIThread() on Activity, postDelayed() on View.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 78,
+  "question": "The code sequence found inside the <intent-filter> tag will:",
+  "answers": [
+   {
+    "text": "filter the content send by the activity when using Intent objects",
+    "isCorrect": false
+   },
+   {
+    "text": "launching an activity when opening the app",
+    "isCorrect": true
+   },
+   {
+    "text": "will trigger runtime exceptions",
+    "isCorrect": false
+   },
+   {
+    "text": "filter the activity based on a predefined criteria",
+    "isCorrect": true
+   },
+   {
+    "text": "other results not specified here",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_03 p29",
+  "explanation": "intent-filter with MAIN+LAUNCHER → launches Activity when app opens (b✅). intent-filter filters Activity on predefined criteria — what Intent types it can handle (d✅).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 79,
+  "question": "For accessing a network the following permission is needed:",
+  "answers": [
+   {
+    "text": "CALL_PHONE",
+    "isCorrect": false
+   },
+   {
+    "text": "INTERNET",
+    "isCorrect": true
+   },
+   {
+    "text": "WIFI",
+    "isCorrect": false
+   },
+   {
+    "text": "ETHERNET",
+    "isCorrect": false
+   },
+   {
+    "text": "NETWORK",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_02 p24",
+  "explanation": "INTERNET permission is required for any network access. CALL_PHONE is for phone calls. WIFI, ETHERNET, NETWORK don't exist as Android permissions.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 80,
+  "question": "To occupy the entire space left free by 3 TextView controls in one LinearLayout container, they require the inclusion of the attribute:",
+  "answers": [
+   {
+    "text": "Layout_weight, with value 1 for each control",
+    "isCorrect": true
+   },
+   {
+    "text": "Gravity, with value 1 for each control",
+    "isCorrect": false
+   },
+   {
+    "text": "Layout_height, with value 1 for each control",
+    "isCorrect": false
+   },
+   {
+    "text": "Layout_width with value 1 for each control",
+    "isCorrect": false
+   },
+   {
+    "text": "Layout_gravity, with value 1 for each control",
+    "isCorrect": false
+   }
+  ],
+  "category": "Standard Android (LinearLayout)",
+  "explanation": "android:layout_weight=\"1\" for each control distributes remaining space equally among the 3 TextViews. Specific to LinearLayout.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 81,
+  "question": "What are valid types of layouts used for creating user screens?",
+  "answers": [
+   {
+    "text": "TableLayout",
+    "isCorrect": true
+   },
+   {
+    "text": "AbsoluteLayout (deprecated)",
+    "isCorrect": true
+   },
+   {
+    "text": "GridLayout",
+    "isCorrect": true
+   },
+   {
+    "text": "RelativeLayout",
+    "isCorrect": true
+   },
+   {
+    "text": "ScrollView / HorizontalScrollView",
+    "isCorrect": true
+   },
+   {
+    "text": "LinearLayout",
+    "isCorrect": true
+   },
+   {
+    "text": "TotalLayout",
+    "isCorrect": false
+   },
+   {
+    "text": "FrameLayout",
+    "isCorrect": true
+   },
+   {
+    "text": "ConstraintLayout",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_05 p8-9",
+  "explanation": "Valid: LinearLayout, TableLayout, GridLayout, RelativeLayout, ConstraintLayout, FrameLayout, ScrollView/HorizontalScrollView, AbsoluteLayout(deprecated) . TotalLayout doesn't exist .",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 82,
+  "question": "Let's consider an activity which includes the fragment A. This is replaced with fragment B through a transaction. What is the behaviour of pressing the Back key?",
+  "answers": [
+   {
+    "text": "Fragment B always remains showed",
+    "isCorrect": false
+   },
+   {
+    "text": "It goes back to fragment A if the addToBackStack() method has been called before committing the transaction",
+    "isCorrect": true
+   },
+   {
+    "text": "It always goes back to fragment A",
+    "isCorrect": false
+   },
+   {
+    "text": "It goes back to fragment A if the startActivity() method has been called before committing the transaction",
+    "isCorrect": false
+   },
+   {
+    "text": "It always goes back to the last activity",
+    "isCorrect": false
+   }
+  ],
+  "category": "Standard Android (Fragments)",
+  "explanation": "addToBackStack() adds the transaction to the back stack. If called before commit(), Back key returns to Fragment A. If NOT called, Back key exits the Activity.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 83,
+  "question": "What is the native code for the Android OS?",
+  "answers": [
+   {
+    "text": "Kotlin",
+    "isCorrect": false
+   },
+   {
+    "text": "Java",
+    "isCorrect": false
+   },
+   {
+    "text": "Scala",
+    "isCorrect": false
+   },
+   {
+    "text": "Python",
+    "isCorrect": false
+   },
+   {
+    "text": "Swift",
+    "isCorrect": false
+   },
+   {
+    "text": "C/C++",
+    "isCorrect": true
+   },
+   {
+    "text": "Objective-C",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_02 p28",
+  "explanation": "Android OS kernel and native libraries are written in C/C++ . Java/Kotlin are for apps. Swift and Objective-C are for iOS/Apple.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 84,
+  "question": "The permissions necessary for an application are added in the file:",
+  "answers": [
+   {
+    "text": "build.gradle(project)",
+    "isCorrect": false
+   },
+   {
+    "text": "AndroidManifest.xml",
+    "isCorrect": true
+   },
+   {
+    "text": "Permissions.xml",
+    "isCorrect": false
+   },
+   {
+    "text": "build.gradle(module)",
+    "isCorrect": false
+   },
+   {
+    "text": "MainActivity.java",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_02 p23-26",
+  "explanation": "is added in AndroidManifest.xml . build.gradle contains build configuration. Permissions.xml doesn't exist.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 85,
+  "question": "What is the role of a Handler used in an asynchronous operation?",
+  "answers": [
+   {
+    "text": "manages messages sent between threads",
+    "isCorrect": true
+   },
+   {
+    "text": "interacts with the Looper class to dispatch messages",
+    "isCorrect": true
+   },
+   {
+    "text": "knows how to handle runnable objects",
+    "isCorrect": true
+   },
+   {
+    "text": "blocks messages coming from a specific thread",
+    "isCorrect": false
+   },
+   {
+    "text": "posts messages into the MessageQueue",
+    "isCorrect": true
+   },
+   {
+    "text": "used for processing resources based on their unique identifier",
+    "isCorrect": false
+   }
+  ],
+  "category": "Standard Android (Handler/Looper)",
+  "explanation": "Handler : manages messages between threads (a✅), interacts with Looper for dispatch (b✅), executes Runnables via Handler.post(Runnable) (c✅), posts messages to MessageQueue (e✅). Does NOT block messages (d❌).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 86,
+  "question": "Which of the following scales is recommended being used for Android controllers?",
+  "answers": [
+   {
+    "text": "sp (scale independent pixels)",
+    "isCorrect": false
+   },
+   {
+    "text": "dp (density independent pixels)",
+    "isCorrect": true
+   },
+   {
+    "text": "pt (points)",
+    "isCorrect": false
+   },
+   {
+    "text": "px (pixels)",
+    "isCorrect": false
+   },
+   {
+    "text": "in (inches)",
+    "isCorrect": false
+   }
+  ],
+  "category": "Standard Android (dp/sp)",
+  "explanation": "dp (density-independent pixels) is recommended for layouts and controls — ensures same visual size on screens with different densities. sp is recommended for text. px, pt, in are not recommended.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 87,
+  "question": "Which method is used for displaying the layout of an activity?",
+  "answers": [
+   {
+    "text": "setView()",
+    "isCorrect": false
+   },
+   {
+    "text": "displayView()",
+    "isCorrect": false
+   },
+   {
+    "text": "setLayoutView",
+    "isCorrect": false
+   },
+   {
+    "text": "setContentView()",
+    "isCorrect": true
+   },
+   {
+    "text": "displayLayout()",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_03 p15",
+  "explanation": "setContentView() in onCreate(). This is the only real method for displaying an Activity's layout. setView(), displayView(), setLayoutView, displayLayout() don't exist in SDK.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 88,
+  "question": "What method is used to save changes in fragment transactions?",
+  "answers": [
+   {
+    "text": "commit",
+    "isCorrect": true
+   },
+   {
+    "text": "execute",
+    "isCorrect": false
+   },
+   {
+    "text": "replace",
+    "isCorrect": false
+   },
+   {
+    "text": "add",
+    "isCorrect": false
+   }
+  ],
+  "category": "Standard Android (Fragments)",
+  "explanation": "commit() or commitAllowingStateLoss() finalizes and applies a FragmentTransaction. replace() and add() are fragment operations within the transaction, not the save methods.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 89,
+  "question": "Which is a valid BaseAdapter method that can be overridden?",
+  "answers": [
+   {
+    "text": "getItem()",
+    "isCorrect": true
+   },
+   {
+    "text": "getItemId()",
+    "isCorrect": true
+   },
+   {
+    "text": "getView()",
+    "isCorrect": true
+   },
+   {
+    "text": "getRow()",
+    "isCorrect": false
+   },
+   {
+    "text": "getPosition()",
+    "isCorrect": false
+   },
+   {
+    "text": "getItemPosition()",
+    "isCorrect": false
+   },
+   {
+    "text": "getCount()",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_06 p16",
+  "explanation": "The 4 abstract BaseAdapter methods: getCount(), getItem(int position), getItemId(int position), getView(int position, View convertView, ViewGroup parent) . getRow(), getPosition(), getItemPosition() don't exist.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 90,
+  "question": "Which method allows users to use a file for writing in the internal storage?",
+  "answers": [
+   {
+    "text": "openFileInput",
+    "isCorrect": false
+   },
+   {
+    "text": "saveToInternalStorage",
+    "isCorrect": false
+   },
+   {
+    "text": "openFileOutput",
+    "isCorrect": true
+   },
+   {
+    "text": "openFileWriting",
+    "isCorrect": false
+   },
+   {
+    "text": "openFileReading",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_10 p8",
+  "explanation": "openFileOutput() using a FileOutputStream object – Write bytes into the file. openFileInput() is for reading. saveToInternalStorage(), openFileWriting(), openFileReading() don't exist.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 91,
+  "question": "What is the role of an Android adapter?",
+  "answers": [
+   {
+    "text": "to behave as an adapter between the data and the UI",
+    "isCorrect": true
+   },
+   {
+    "text": "to create a view for each item in the collection",
+    "isCorrect": true
+   },
+   {
+    "text": "to control how the data is handled by the user",
+    "isCorrect": false
+   },
+   {
+    "text": "to mitigate the interaction between data source and controls",
+    "isCorrect": false
+   },
+   {
+    "text": "to manage items inside data collections",
+    "isCorrect": false
+   },
+   {
+    "text": "to bind the control to the data source",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_06 p7",
+  "explanation": "Adapter: behaves as adapter between data and UI (a✅). Creates a View for each element from data source (b✅). Binds control to data source (f✅).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 92,
+  "question": "Which of the following methods is running on the UI thread?",
+  "answers": [
+   {
+    "text": "onProgressUpdate()",
+    "isCorrect": true
+   },
+   {
+    "text": "onPostExecute()",
+    "isCorrect": true
+   },
+   {
+    "text": "doInBackground()",
+    "isCorrect": false
+   },
+   {
+    "text": "publishProgress()",
+    "isCorrect": false
+   },
+   {
+    "text": "onPreExecute()",
+    "isCorrect": true
+   }
+  ],
+  "category": "Standard Android (AsyncTask)",
+  "explanation": "Run on UI thread : onPreExecute() , onPostExecute() , onProgressUpdate() . doInBackground() runs on background thread.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 93,
+  "question": "Which of the following Android directories allows users to include any type of resource and refer to it by using an identifier?",
+  "answers": [
+   {
+    "text": "res/layout",
+    "isCorrect": false
+   },
+   {
+    "text": "res/assets",
+    "isCorrect": false
+   },
+   {
+    "text": "res/raw",
+    "isCorrect": true
+   },
+   {
+    "text": "res/any",
+    "isCorrect": false
+   },
+   {
+    "text": "res/xml",
+    "isCorrect": false
+   },
+   {
+    "text": "res/drawable",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_02 p22",
+  "explanation": "res/raw allows including any type of resource file accessible via R.raw.resourceName. res/assets doesn't generate IDs. res/any doesn't exist. res/layout, res/xml, res/drawable are for specific types.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 94,
+  "question": "What is the meaning of SoC architecture?",
+  "answers": [
+   {
+    "text": "service on schedule",
+    "isCorrect": false
+   },
+   {
+    "text": "software online communications",
+    "isCorrect": false
+   },
+   {
+    "text": "system on a chip",
+    "isCorrect": true
+   },
+   {
+    "text": "security operation center",
+    "isCorrect": false
+   },
+   {
+    "text": "server on controls",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_02 (SoC)",
+  "explanation": "SoC = System on a Chip : CPU, GPU, RAM, modem, Bluetooth, WiFi etc. integrated on a single silicon chip (e.g., Qualcomm Snapdragon, Samsung Exynos).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 95,
+  "question": "Which of the following are methods specific to the activity life cycle?",
+  "answers": [
+   {
+    "text": "onCreate",
+    "isCorrect": true
+   },
+   {
+    "text": "onStart",
+    "isCorrect": true
+   },
+   {
+    "text": "onRun",
+    "isCorrect": false
+   },
+   {
+    "text": "onPause",
+    "isCorrect": true
+   },
+   {
+    "text": "onTerminate",
+    "isCorrect": false
+   },
+   {
+    "text": "onFinish",
+    "isCorrect": false
+   },
+   {
+    "text": "onDestroy",
+    "isCorrect": true
+   },
+   {
+    "text": "onResume",
+    "isCorrect": true
+   },
+   {
+    "text": "onEnd",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_03 p13",
+  "explanation": "Lifecycle: onCreate, onStart, onResume, onPause, onStop, onRestart, onDestroy . onRun, onTerminate, onFinish, onEnd don't exist in Android lifecycle.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 96,
+  "question": "What are true statements regarding the following snippet of code? <Button android:onClick=\"myMethod\" ... />",
+  "answers": [
+   {
+    "text": "the activity must override the onClick(View view) method",
+    "isCorrect": true
+   },
+   {
+    "text": "the button doesn't know how to handle the on click event",
+    "isCorrect": false
+   },
+   {
+    "text": "the button uses anonymous classes for managing the on click event",
+    "isCorrect": false
+   },
+   {
+    "text": "the button is instructed to search for the onClick method at the activity level",
+    "isCorrect": true
+   },
+   {
+    "text": "the activity is forced to implement the View.OnClickListener interface",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_05 p27",
+  "explanation": "android:onClick='methodName' → Activity must have public void methodName(View view) (a✅). Button searches for method at Activity level (d✅). Activity forced to implement View.OnClickListener (e✅).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 97,
+  "question": "Usually, it is used to display a single visual component at a time which container:",
+  "answers": [
+   {
+    "text": "RelativeLayout",
+    "isCorrect": false
+   },
+   {
+    "text": "GridLayout",
+    "isCorrect": false
+   },
+   {
+    "text": "TableLayout",
+    "isCorrect": false
+   },
+   {
+    "text": "FrameLayout",
+    "isCorrect": true
+   },
+   {
+    "text": "LinearLayout",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_05 p9",
+  "explanation": "FrameLayout – 'Visual components have stack based management'. FrameLayout is designed to display a single child at a time (others overlap). Ideal for fragments.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 98,
+  "question": "What are the valid map types in Google Maps?",
+  "answers": [
+   {
+    "text": "Terrain",
+    "isCorrect": true
+   },
+   {
+    "text": "Road",
+    "isCorrect": false
+   },
+   {
+    "text": "Hybrid",
+    "isCorrect": true
+   },
+   {
+    "text": "Normal",
+    "isCorrect": true
+   },
+   {
+    "text": "Native",
+    "isCorrect": false
+   },
+   {
+    "text": "Panoramic",
+    "isCorrect": false
+   },
+   {
+    "text": "Satellite",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_12 p23,28",
+  "explanation": "Valid types: Normal, Hybrid, Terrain, Satellite . Road, Native, Panoramic don't exist as Map types.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 99,
+  "question": "What is true about the following line of code: Intent intent = new Intent(this, ClassName.class)",
+  "answers": [
+   {
+    "text": "it is an implicit intent",
+    "isCorrect": false
+   },
+   {
+    "text": "can include the Bundle class",
+    "isCorrect": false
+   },
+   {
+    "text": "can be used to pass data",
+    "isCorrect": true
+   },
+   {
+    "text": "it is an explicit intent",
+    "isCorrect": true
+   },
+   {
+    "text": "can be used to open a new Activity",
+    "isCorrect": true
+   },
+   {
+    "text": "it is not correct initialized",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_03 p21,25",
+  "explanation": "Explicit intent with class name specified (d✅). startActivity(intent) opens Activity (e✅). putExtra() adds data (c✅). Bundle is added separately, not in constructor (b❌).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 100,
+  "question": "Which is the Room annotation used for defining the class associated with a table?",
+  "answers": [
+   {
+    "text": "@Table",
+    "isCorrect": false
+   },
+   {
+    "text": "@DatabaseTable",
+    "isCorrect": false
+   },
+   {
+    "text": "@View",
+    "isCorrect": false
+   },
+   {
+    "text": "@Entity",
+    "isCorrect": true
+   },
+   {
+    "text": "@Dao",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_10 p42",
+  "explanation": "@Entity(tableName = \"users\") defines a Java/Kotlin class as a Room database table. @Dao is for access interfaces. @Table, @DatabaseTable, @View don't exist in Room.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 101,
+  "question": "The control used for selecting a value from a given interval is?",
+  "answers": [
+   {
+    "text": "ActionBar",
+    "isCorrect": false
+   },
+   {
+    "text": "SeekBar",
+    "isCorrect": true
+   },
+   {
+    "text": "Slider",
+    "isCorrect": false
+   },
+   {
+    "text": "ProgressBar",
+    "isCorrect": false
+   },
+   {
+    "text": "Button",
+    "isCorrect": false
+   },
+   {
+    "text": "SelectBar",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_05 p14",
+  "explanation": "SeekBar extends ProgressBar, used for choosing a current value by dragging a thumb between 0 and max. ProgressBar is not interactive. SelectBar, ActionBar are not for value selection.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 102,
+  "question": "What method is used to handle a menu item selection in an activity?",
+  "answers": [
+   {
+    "text": "onOptionsItemSelected()",
+    "isCorrect": true
+   },
+   {
+    "text": "onOptionsMenuItemSelected()",
+    "isCorrect": false
+   },
+   {
+    "text": "onContextItemSelected()",
+    "isCorrect": false
+   },
+   {
+    "text": "registerForContextMenu()",
+    "isCorrect": false
+   },
+   {
+    "text": "onCreateOptionsMenuItem()",
+    "isCorrect": false
+   }
+  ],
+  "category": "Standard Android (Menu)",
+  "explanation": "onOptionsItemSelected(MenuItem item) is called when user selects an item from the options menu. onContextItemSelected() is for context menu. registerForContextMenu() registers a View.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 103,
+  "question": "Which building management tools can be used implicitly (by default) in Android?",
+  "answers": [
+   {
+    "text": "Maven",
+    "isCorrect": false
+   },
+   {
+    "text": "CMake",
+    "isCorrect": false
+   },
+   {
+    "text": "Gradle",
+    "isCorrect": true
+   },
+   {
+    "text": "Ant",
+    "isCorrect": false
+   },
+   {
+    "text": "MSBuild",
+    "isCorrect": false
+   }
+  ],
+  "category": "DMA_02 p27",
+  "explanation": "Android Studio uses Gradle as the default build system. Maven and Ant were used previously. CMake is for native code (NDK). MSBuild is for .NET/Microsoft ecosystem.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 104,
+  "question": "For passing an instance of a user defined class between Android components using an Intent is necessary to:",
+  "answers": [
+   {
+    "text": "implement Readable interface",
+    "isCorrect": false
+   },
+   {
+    "text": "no need to implement an interface",
+    "isCorrect": false
+   },
+   {
+    "text": "implement Parcelable interface",
+    "isCorrect": true
+   },
+   {
+    "text": "implement Cloneable interface",
+    "isCorrect": false
+   },
+   {
+    "text": "implement Comparable interface",
+    "isCorrect": false
+   },
+   {
+    "text": "implement Serializable interface",
+    "isCorrect": true
+   }
+  ],
+  "category": "DMA_06 p29-32",
+  "explanation": "Serializable – Java, Storage and Parcelable – Android, Transport. Both allow sending objects via Intent. Readable, Cloneable, Comparable are not relevant. 'No need' is false.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 105,
+  "question": "What is the mechanism regarding the following snippet of code? Button btn = findViewById(R.id.myButton); btn.setOnClickListener(new View.OnClickListener() { @Override public void onClick(View v) { ... } });",
+  "answers": [
+   {
+    "text": "The button uses specialized classes for handling the on click event",
+    "isCorrect": false
+   },
+   {
+    "text": "The button uses anonymous classes for managing the on click event",
+    "isCorrect": true
+   },
+   {
+    "text": "The activity must override the onClick(View view) method",
+    "isCorrect": false
+   },
+   {
+    "text": "The button is instructed to search for the onClick method at the activity level",
+    "isCorrect": false
+   },
+   {
+    "text": "The activity is forced to implement the View.OnClickListener interface",
+    "isCorrect": false
+   }
+  ],
+  "category": "Official Q5",
+  "explanation": "new View.OnClickListener() { ... } is an anonymous class — a class defined and instantiated inline without giving it a name. This pattern is a common Java idiom for event handling.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 106,
+  "question": "What is the efficiency advantage of a RecyclerView compared to a regular ListView?",
+  "answers": [
+   {
+    "text": "RecyclerView offers improved performance, flexible layout management, and advanced features (like animations) when compared to ListView.",
+    "isCorrect": true
+   },
+   {
+    "text": "RecyclerView does not support custom adapters, unlike ListView.",
+    "isCorrect": false
+   },
+   {
+    "text": "There is no structural difference; both are equally performant.",
+    "isCorrect": false
+   },
+   {
+    "text": "RecyclerView is only compatible with Kotlin, whereas ListView is only for Java.",
+    "isCorrect": false
+   }
+  ],
+  "category": "Official Q7",
+  "explanation": "RecyclerView uses the ViewHolder pattern by default (enforced), supports multiple LayoutManagers (Linear, Grid, Staggered), has built-in animation support, and is more memory-efficient than ListView.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 107,
+  "question": "What are the programming languages that can be used to develop an Android application?",
+  "answers": [
+   {
+    "text": "Kotlin",
+    "isCorrect": true
+   },
+   {
+    "text": "Python",
+    "isCorrect": false
+   },
+   {
+    "text": "Objective-C",
+    "isCorrect": false
+   },
+   {
+    "text": "Java",
+    "isCorrect": true
+   },
+   {
+    "text": "Swift",
+    "isCorrect": false
+   },
+   {
+    "text": "Scala",
+    "isCorrect": false
+   },
+   {
+    "text": "C/C++",
+    "isCorrect": true
+   }
+  ],
+  "category": "Official Q8",
+  "explanation": "Official Android development languages: Kotlin (primary), Java (traditional), C/C++ (via NDK for native code). Python, Objective-C (iOS), Swift (iOS), Scala are not officially supported.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 108,
+  "question": "What is the meaning of a SIP and SoC architecture?",
+  "answers": [
+   {
+    "text": "System in Product / Security Operation Center",
+    "isCorrect": false
+   },
+   {
+    "text": "System in Package / Software online Communications",
+    "isCorrect": false
+   },
+   {
+    "text": "System in Product / System on Controls",
+    "isCorrect": false
+   },
+   {
+    "text": "System in Package / System on a Chip",
+    "isCorrect": true
+   },
+   {
+    "text": "System on Package / System on a Chip",
+    "isCorrect": false
+   }
+  ],
+  "category": "Official Q9",
+  "explanation": "SiP = System in Package : multiple chips in one package. SoC = System on a Chip : entire computer on a single chip. Both are mobile hardware architecture concepts.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 109,
+  "question": "What does this method call execute? DatabaseReference mDatabase = FirebaseDatabase.getInstance().getReference(); mDatabase.child(\"users\").child(\"123\").get().addOnCompleteListener(...);",
+  "answers": [
+   {
+    "text": "It updates the data if it exists; otherwise, it does nothing.",
+    "isCorrect": false
+   },
+   {
+    "text": "It retrieves the \"123\" node from the \"users\" path, then calls the listener upon completion.",
+    "isCorrect": true
+   },
+   {
+    "text": "It only retrieves the \"name\" child within the \"123\" node but leaves everything else.",
+    "isCorrect": false
+   },
+   {
+    "text": "It removes the entire \"users\" node from the database.",
+    "isCorrect": false
+   }
+  ],
+  "category": "Official Q10",
+  "explanation": ".child(\"users\").child(\"123\").get() navigates to the path users/123 and retrieves that node's data. The addOnCompleteListener is called with a DataSnapshot when the read completes.",
+  "code": "DatabaseReference mDatabase = FirebaseDatabase.getInstance().getReference();\nmDatabase.child(\"users\").child(\"123\").get().addOnCompleteListener(new OnCompleteListener<DataSnapshot>() { ... });",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 110,
+  "question": "What layout properties can take match_parent values?",
+  "answers": [
+   {
+    "text": "layout_width, layout_height",
+    "isCorrect": true
+   },
+   {
+    "text": "gravity and layout_gravity",
+    "isCorrect": false
+   },
+   {
+    "text": "Only layout_width",
+    "isCorrect": false
+   },
+   {
+    "text": "None of the choices",
+    "isCorrect": false
+   }
+  ],
+  "category": "Official Q11",
+  "explanation": "layout_width and layout_height can take the value match_parent (or fill_parent, which is deprecated). gravity and layout_gravity take values like center, start, end, etc.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 111,
+  "question": "What Room annotation is used for defining a column in a database?",
+  "answers": [
+   {
+    "text": "@ColumnData",
+    "isCorrect": false
+   },
+   {
+    "text": "@ColumnType",
+    "isCorrect": false
+   },
+   {
+    "text": "@ColumnInfo",
+    "isCorrect": true
+   },
+   {
+    "text": "@ColumnDefinition",
+    "isCorrect": false
+   },
+   {
+    "text": "@ColumnDeclaration",
+    "isCorrect": false
+   }
+  ],
+  "category": "Official Q12",
+  "explanation": "@ColumnInfo(name = \"column_name\") is used to define a column in a Room database table. It optionally specifies the column name if different from the field name. @ColumnData, @ColumnType, @ColumnDefinition, @ColumnDeclaration don't exist in Room.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 112,
+  "question": "What ViewHolder represents in the context of custom adapter?",
+  "answers": [
+   {
+    "text": "required only on Android versions older than 4.0",
+    "isCorrect": false
+   },
+   {
+    "text": "it's a mechanism for caching user credentials securely",
+    "isCorrect": false
+   },
+   {
+    "text": "it's a pattern used solely to implement animations in RecyclerView",
+    "isCorrect": false
+   },
+   {
+    "text": "it reduces the repeated inflation of views and frequent calls to findViewById, improving scrolling performance",
+    "isCorrect": true
+   }
+  ],
+  "category": "Official Q17",
+  "explanation": "ViewHolder pattern caches view references so that findViewById() is not called on every scroll position. This avoids expensive layout inflation and view lookup, dramatically improving scroll performance.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 113,
+  "question": "What is true about the following line of code? Intent intent = new Intent(this, ClassName.class);",
+  "answers": [
+   {
+    "text": "can include the Bundle class",
+    "isCorrect": true
+   },
+   {
+    "text": "it is not correctly initialized",
+    "isCorrect": false
+   },
+   {
+    "text": "can be used to pass data",
+    "isCorrect": true
+   },
+   {
+    "text": "it is an explicit intent",
+    "isCorrect": true
+   },
+   {
+    "text": "it is an implicit intent",
+    "isCorrect": false
+   },
+   {
+    "text": "can be used to open a new Activity",
+    "isCorrect": true
+   }
+  ],
+  "category": "Official Q20",
+  "explanation": "This is an explicit intent (d✅) — specifies exact class name. Can pass data via putExtra() (c✅). Can open new Activity (f✅). Bundle can be included separately (a✅). Correctly initialized (b❌). Not implicit (e❌).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 116,
+  "question": "What does the following code sequence achieve in Android? LayoutInflater inflater = LayoutInflater.from(this); View customView = inflater.inflate(R.layout.custom_layout, null);",
+  "answers": [
+   {
+    "text": "it loads the XML layout resource into memory but does not return a View object",
+    "isCorrect": false
+   },
+   {
+    "text": "it dynamically inflates the specified layout resource (R.layout.custom_layout) into a corresponding View object",
+    "isCorrect": true
+   },
+   {
+    "text": "it automatically updates all child views once they are loaded",
+    "isCorrect": false
+   },
+   {
+    "text": "it handles lifecycle events like onCreate and onResume automatically",
+    "isCorrect": false
+   }
+  ],
+  "category": "Official Q25",
+  "explanation": "LayoutInflater.inflate() dynamically converts an XML layout resource into a View object hierarchy at runtime. This is fundamental for custom adapters, dialogs, and fragments.",
+  "code": "LayoutInflater inflater = LayoutInflater.from(this);\nView customView = inflater.inflate(R.layout.custom_layout, null);",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 117,
+  "question": "Which are valid types of layouts used for creating user interfaces?",
+  "answers": [
+   {
+    "text": "TableLayout",
+    "isCorrect": true
+   },
+   {
+    "text": "LegacyLayoutLayout",
+    "isCorrect": false
+   },
+   {
+    "text": "ScrollView",
+    "isCorrect": true
+   },
+   {
+    "text": "ConstraintLayout",
+    "isCorrect": true
+   },
+   {
+    "text": "TotalLayout",
+    "isCorrect": false
+   },
+   {
+    "text": "LinearLayout",
+    "isCorrect": true
+   },
+   {
+    "text": "FrameLayout",
+    "isCorrect": true
+   }
+  ],
+  "category": "Official Q30",
+  "explanation": "Valid layouts: TableLayout, ScrollView, ConstraintLayout, LinearLayout, FrameLayout . LegacyLayoutLayout and TotalLayout do not exist in Android SDK.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 118,
+  "question": "Which of the following methods runs on the UI thread?",
+  "answers": [
+   {
+    "text": "doInBackground()",
+    "isCorrect": false
+   },
+   {
+    "text": "publishProgress()",
+    "isCorrect": false
+   },
+   {
+    "text": "onBackground()",
+    "isCorrect": false
+   },
+   {
+    "text": "run()",
+    "isCorrect": false
+   },
+   {
+    "text": "doExecute()",
+    "isCorrect": false
+   },
+   {
+    "text": "onProgressUpdate()",
+    "isCorrect": true
+   }
+  ],
+  "category": "Official Q31",
+  "explanation": "onProgressUpdate() runs on the UI thread — it receives progress updates published from doInBackground() via publishProgress(). doInBackground() runs on background thread. onBackground(), doExecute() don't exist.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 119,
+  "question": "What methods are part of the Activity lifecycle?",
+  "answers": [
+   {
+    "text": "onBackground()",
+    "isCorrect": false
+   },
+   {
+    "text": "onPause()",
+    "isCorrect": true
+   },
+   {
+    "text": "onStop()",
+    "isCorrect": true
+   },
+   {
+    "text": "void()",
+    "isCorrect": false
+   },
+   {
+    "text": "onResume()",
+    "isCorrect": true
+   },
+   {
+    "text": "onDestroy()",
+    "isCorrect": true
+   }
+  ],
+  "category": "Official Q32",
+  "explanation": "Valid lifecycle methods: onPause(), onStop(), onResume(), onDestroy() . onBackground() and void() don't exist in the Activity lifecycle.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 120,
+  "question": "What is an Android Service?",
+  "answers": [
+   {
+    "text": "an application system component that does NOT have a UI",
+    "isCorrect": true
+   },
+   {
+    "text": "a special component that runs visual animations",
+    "isCorrect": false
+   },
+   {
+    "text": "an Android process that runs inside a background service",
+    "isCorrect": false
+   },
+   {
+    "text": "an application system component used for managing application files",
+    "isCorrect": false
+   }
+  ],
+  "category": "Official Q34",
+  "explanation": "An Android Service is an application component that runs without a user interface , performing long-running operations or background tasks. It runs in the main thread unless explicitly moved to background.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 121,
+  "question": "Which of the following statements are correct regarding ConstraintLayout in Android?",
+  "answers": [
+   {
+    "text": "it supports features like Guidelines and Barriers to better position UI elements",
+    "isCorrect": true
+   },
+   {
+    "text": "it allows you to position UI elements by defining constraints relative to parent or sibling views",
+    "isCorrect": true
+   },
+   {
+    "text": "it can help reduce nested layouts, leading to improved performance",
+    "isCorrect": true
+   },
+   {
+    "text": "it cannot be used to create complex animations or motion-based layouts",
+    "isCorrect": false
+   },
+   {
+    "text": "it requires match_parent for width and height in all child views",
+    "isCorrect": false
+   }
+  ],
+  "category": "Official Q36",
+  "explanation": "ConstraintLayout: supports Guidelines and Barriers (a✅), positions via constraints to parent/siblings (b✅), reduces nesting for performance (c✅). CAN be used for animations via MotionLayout (d❌). Doesn't require match_parent (e❌).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 122,
+  "question": "Inside the context of an Activity class, the visual interface is represented by:",
+  "answers": [
+   {
+    "text": "RelativeLayout",
+    "isCorrect": false
+   },
+   {
+    "text": "RadioGroup",
+    "isCorrect": false
+   },
+   {
+    "text": "Intent",
+    "isCorrect": false
+   },
+   {
+    "text": "View",
+    "isCorrect": true
+   },
+   {
+    "text": "Component",
+    "isCorrect": false
+   },
+   {
+    "text": "Content",
+    "isCorrect": false
+   }
+  ],
+  "category": "Official Q37",
+  "explanation": "In Android, all visual elements — from buttons to text fields to layouts — extend the View class. The visual interface of an Activity is composed of a hierarchy of Views.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 123,
+  "question": "Which of the following libraries allow XML processing in Android?",
+  "answers": [
+   {
+    "text": "SAX",
+    "isCorrect": true
+   },
+   {
+    "text": "RestXML",
+    "isCorrect": false
+   },
+   {
+    "text": "XML Pull",
+    "isCorrect": true
+   },
+   {
+    "text": "ReadXML",
+    "isCorrect": false
+   },
+   {
+    "text": "DOM",
+    "isCorrect": true
+   }
+  ],
+  "category": "Official Q40",
+  "explanation": "Valid XML libraries in Android: SAX (Simple API for XML), XML Pull (XmlPullParser), and DOM (Document Object Model). RestXML and ReadXML don't exist.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 124,
+  "question": "What is the role of a Handler used in asynchronous operations?",
+  "answers": [
+   {
+    "text": "layout messages coming from a specific thread",
+    "isCorrect": false
+   },
+   {
+    "text": "posts messages into the MessageQueue",
+    "isCorrect": true
+   },
+   {
+    "text": "interacts with the Looper class to dispatch messages",
+    "isCorrect": true
+   },
+   {
+    "text": "used for allocating resources based on their unique identifiers",
+    "isCorrect": false
+   },
+   {
+    "text": "managing messages sent between threads",
+    "isCorrect": true
+   },
+   {
+    "text": "knows how to handle runnable objects",
+    "isCorrect": true
+   }
+  ],
+  "category": "Official Q42",
+  "explanation": "Handler: posts messages to MessageQueue (b✅), interacts with Looper (c✅), manages messages between threads (e✅), handles Runnable objects via post() (f✅). 'Allocating resources' is not a Handler role.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 125,
+  "question": "For creating the indexing Android view fields using code we reference and refer to it by using its resource ID:",
+  "answers": [
+   {
+    "text": "R.layout",
+    "isCorrect": false
+   },
+   {
+    "text": "R.string",
+    "isCorrect": false
+   },
+   {
+    "text": "R.style",
+    "isCorrect": false
+   },
+   {
+    "text": "R.id",
+    "isCorrect": true
+   },
+   {
+    "text": "R.drawable",
+    "isCorrect": false
+   },
+   {
+    "text": "R.animable",
+    "isCorrect": false
+   }
+  ],
+  "category": "Official Q43",
+  "explanation": "R.id.viewName is used to reference UI elements defined in XML. R.layout is for layouts, R.string for strings, R.drawable for images, R.style for styles. R.animable doesn't exist.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 126,
+  "question": "For passing an instance of a user-defined class between Android components using an Intent, it is necessary to:",
+  "answers": [
+   {
+    "text": "the class to implement any interface",
+    "isCorrect": false
+   },
+   {
+    "text": "implement Parcelable interface",
+    "isCorrect": true
+   },
+   {
+    "text": "implement Serializable interface",
+    "isCorrect": true
+   },
+   {
+    "text": "implement Readable interface",
+    "isCorrect": false
+   },
+   {
+    "text": "implement Comparable interface",
+    "isCorrect": false
+   },
+   {
+    "text": "implement Cloneable interface",
+    "isCorrect": false
+   }
+  ],
+  "category": "Official Q44",
+  "explanation": "Serializable (Java standard, slower) and Parcelable (Android-specific, faster) allow objects to be passed via Intent. Readable, Comparable, Cloneable are not relevant for Intent data passing.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 127,
+  "question": "When does the ViewHolder associating with a RecyclerView.Adapter need to be filled with data from the item source?",
+  "answers": [
+   {
+    "text": "in the onViewHolder() method",
+    "isCorrect": false
+   },
+   {
+    "text": "in the onCreateViewHolder() method",
+    "isCorrect": false
+   },
+   {
+    "text": "in the onCreate(ViewHolder) method",
+    "isCorrect": false
+   },
+   {
+    "text": "in the onBindViewHolder() method",
+    "isCorrect": true
+   }
+  ],
+  "category": "Official Q45",
+  "explanation": "onBindViewHolder() is called when RecyclerView needs to display data for a specific position. Here you bind data from your dataset to the ViewHolder's views. onCreateViewHolder() only creates the ViewHolder.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 128,
+  "question": "What are valid types of OnConflictStrategy in the Room API?",
+  "answers": [
+   {
+    "text": "OnConflictStrategy.ROLLBACK",
+    "isCorrect": false
+   },
+   {
+    "text": "OnConflictStrategy.ABORT",
+    "isCorrect": true
+   },
+   {
+    "text": "OnConflictStrategy.DENY",
+    "isCorrect": false
+   },
+   {
+    "text": "OnConflictStrategy.REJECT",
+    "isCorrect": false
+   },
+   {
+    "text": "OnConflictStrategy.REPLACE",
+    "isCorrect": true
+   }
+  ],
+  "category": "Official Q47",
+  "explanation": "Valid Room OnConflictStrategy values: ABORT (rolls back the transaction, default), REPLACE (replaces the conflicting row), IGNORE, FAIL, ROLLBACK. DENY and REJECT don't exist in Room.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 129,
+  "question": "What elements are needed for users to send data between two android activities?",
+  "answers": [
+   {
+    "text": "use ACTION_VIEW for an intent object",
+    "isCorrect": false
+   },
+   {
+    "text": "use ACTION_SEND action for an intent",
+    "isCorrect": false
+   },
+   {
+    "text": "use ACTION_MESSAGE for an implicit intent",
+    "isCorrect": false
+   },
+   {
+    "text": "attach bundle to the implicit intent object",
+    "isCorrect": false
+   },
+   {
+    "text": "put extra data inside bundle",
+    "isCorrect": true
+   },
+   {
+    "text": "use an explicit intent object",
+    "isCorrect": true
+   }
+  ],
+  "category": "Official Q55",
+  "explanation": "To send data between activities: use an explicit intent (f✅) and put extra data in the intent's bundle via putExtra() (e✅). ACTION_VIEW, ACTION_SEND, ACTION_MESSAGE are for implicit intents to external apps.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 130,
+  "question": "Which of the following defines a unit of measurement to be used for Android views?",
+  "answers": [
+   {
+    "text": "dp (scale-independent pixels)",
+    "isCorrect": false
+   },
+   {
+    "text": "px (pixels)",
+    "isCorrect": true
+   },
+   {
+    "text": "pt (points)",
+    "isCorrect": true
+   },
+   {
+    "text": "dip (density-independent pixels)",
+    "isCorrect": true
+   },
+   {
+    "text": "sp (scale-independent pixels)",
+    "isCorrect": true
+   }
+  ],
+  "category": "Official Q56",
+  "explanation": "Valid units: px (pixels), pt (points, 1/72 inch), dip/dp (density-independent pixels, same value), sp (scale-independent pixels, for text). Note: dp and dip are equivalent. 'dp (scale-independent)' label is misleading — dp is density-independent.",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 131,
+  "question": "Which of the following statements are true about customizing or interacting with Google Maps in Android?",
+  "answers": [
+   {
+    "text": "you can add markers to a map using the MarkerOptions class",
+    "isCorrect": true
+   },
+   {
+    "text": "it is impossible to use a Fragment to display a Google Map",
+    "isCorrect": false
+   },
+   {
+    "text": "Google Maps does not offer a way to update location periodically",
+    "isCorrect": false
+   },
+   {
+    "text": "you can change the map type (e.g., Normal, Hybrid, Satellite, Terrain)",
+    "isCorrect": true
+   },
+   {
+    "text": "you can listen for camera movement events using callbacks like OnCameraMoveListener",
+    "isCorrect": true
+   }
+  ],
+  "category": "Official Q57",
+  "explanation": "With Google Maps Android API: MarkerOptions adds markers (a✅), map type can be changed (d✅), OnCameraMoveListener listens for camera changes (e✅). SupportMapFragment CAN display maps (b❌). Location can be updated periodically (c❌).",
+  "source": "android_quiz_all_in_one.html"
+ },
+ {
+  "id": 132,
+  "question": "Which of the following AsyncTask methods are running on the UI thread?",
+  "answers": [
+   {
+    "text": "onPostExecute()",
+    "isCorrect": true
+   },
+   {
+    "text": "publishProgress()",
+    "isCorrect": false
+   },
+   {
+    "text": "doInBackground()",
+    "isCorrect": false
+   },
+   {
+    "text": "run()",
+    "isCorrect": false
+   },
+   {
+    "text": "onPreExecute()",
+    "isCorrect": true
+   },
+   {
+    "text": "onProgressUpdate()",
+    "isCorrect": true
+   }
+  ],
+  "category": "Official Q58",
+  "explanation": "Run on UI thread : onPostExecute() (a✅), onPreExecute() (e✅), onProgressUpdate() (f✅). doInBackground() runs on background thread (c❌). publishProgress() is called from background but triggers onProgressUpdate() on UI. run() is not AsyncTask.",
+  "source": "android_quiz_all_in_one.html"
+ }
+]

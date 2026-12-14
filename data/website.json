@@ -1,0 +1,14 @@
+{
+  "title": "DAM — Grile Examen Android",
+  "description": "Platformă statică de exersare tip grilă pentru examenul la Dezvoltare aplicații mobile (DMA01–DMA09): 132 întrebări oficiale + 344 generate, cu explicații, moduri examen și practică, sesiuni reluabile.",
+  "author": "FiredMosquito831",
+  "links": {
+    "youtube": "https://www.youtube.com/",
+    "github": "https://github.com/FiredMosquito831/dam-grile",
+    "website": "https://firedmosquito831.github.io/dam-grile/"
+  },
+  "branding": {
+    "primaryColor": "blue",
+    "logo": null
+  }
+}
